@@ -403,6 +403,7 @@
       <button class="mode-btn" data-mode="typed" onclick="setMode('typed')">Type answer</button>
     </div>
     <div class="mode-toggle" role="group" aria-label="Test version">
+      <button class="mode-btn ver-btn" data-ver="highyield" onclick="setVersion('highyield')">High yield</button>
       <button class="mode-btn ver-btn" data-ver="condensed" onclick="setVersion('condensed')">Condensed</button>
       <button class="mode-btn ver-btn" data-ver="extended" onclick="setVersion('extended')">Extended</button>
     </div>
@@ -448,11 +449,11 @@ const sections = [
     },
     "options": [
      "Week 6",
-     "Week 8",
      "Week 4",
-     "Week 12"
+     "Week 12",
+     "Week 8"
     ],
-    "correct": 1
+    "correct": 3
    },
    {
     "id": "q002",
@@ -477,16 +478,17 @@ const sections = [
     "options": [
      "Weeks 10–14",
      "Weeks 1–2",
-     "Weeks 20–24",
-     "Weeks 4–8"
+     "Weeks 4–8",
+     "Weeks 20–24"
     ],
-    "correct": 3
+    "correct": 2
    },
    {
     "id": "q003",
     "text": "Which week is called the \"mini-me\" stage, when most organs have already formed?",
     "why": "Week 6: organs are formed even though they haven't reached their final place.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Week 6"
@@ -537,18 +539,19 @@ const sections = [
      ]
     },
     "options": [
+     "At an earlier developmental stage",
      "At a later developmental stage",
      "After birth",
-     "At an earlier developmental stage",
      "During the fetal period only"
     ],
-    "correct": 2
+    "correct": 0
    },
    {
     "id": "q005",
     "text": "Fetal alcohol syndrome results from a disturbance in which stage of craniofacial development?",
     "why": "FAS = stage 1 (~day 17); it produces a midline defect such as an absent philtrum.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Germ layer formation (stage 1)"
@@ -567,12 +570,12 @@ const sections = [
      ]
     },
     "options": [
-     "Germ layer formation (stage 1)",
      "Final differentiation of tissues (stage 5)",
      "Neural tube formation (stage 2)",
-     "Formation of organ systems (stage 4)"
+     "Formation of organ systems (stage 4)",
+     "Germ layer formation (stage 1)"
     ],
-    "correct": 0
+    "correct": 3
    },
    {
     "id": "q006",
@@ -594,12 +597,12 @@ const sections = [
      ]
     },
     "options": [
+     "Neural tube formation",
      "Neural crest migration",
      "Germ layer formation",
-     "Neural tube formation",
      "Final differentiation of tissues"
     ],
-    "correct": 2
+    "correct": 0
    },
    {
     "id": "q007",
@@ -621,11 +624,11 @@ const sections = [
     },
     "options": [
      "Formation of organ systems: primary and secondary palate",
-     "Origin and migration of cell populations (neural crest)",
      "Germ layer formation and initial organization (stage 1)",
-     "Final differentiation of skeletal and muscular tissues"
+     "Final differentiation of skeletal and muscular tissues",
+     "Origin and migration of cell populations (neural crest)"
     ],
-    "correct": 1
+    "correct": 3
    },
    {
     "id": "q008",
@@ -662,6 +665,7 @@ const sections = [
     "text": "Cleft lip and/or palate arise from a disturbance in which stage?",
     "why": "Stage 4: pharyngeal arches and primary/secondary palates form.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Formation of organ systems"
@@ -681,11 +685,11 @@ const sections = [
     },
     "options": [
      "Final differentiation of tissues",
-     "Formation of organ systems",
      "Germ layer formation",
+     "Formation of organ systems",
      "Neural tube formation"
     ],
-    "correct": 1
+    "correct": 2
    },
    {
     "id": "q010",
@@ -710,12 +714,12 @@ const sections = [
      ]
     },
     "options": [
+     "About 5%",
      "About 35%",
      "About 25%",
-     "About 5%",
      "About 60%"
     ],
-    "correct": 2
+    "correct": 0
    },
    {
     "id": "q011",
@@ -738,10 +742,10 @@ const sections = [
     "options": [
      "In the body of the uterus",
      "On the surface of the ovary",
-     "In the uterine (fallopian) tube",
-     "In the cervical canal"
+     "In the cervical canal",
+     "In the uterine (fallopian) tube"
     ],
-    "correct": 2
+    "correct": 3
    },
    {
     "id": "q012",
@@ -763,10 +767,10 @@ const sections = [
     "options": [
      "Epiblast",
      "Hypoblast",
-     "Syncytiotrophoblast",
-     "Cytotrophoblast"
+     "Cytotrophoblast",
+     "Syncytiotrophoblast"
     ],
-    "correct": 2
+    "correct": 3
    },
    {
     "id": "q013",
@@ -840,12 +844,12 @@ const sections = [
      ]
     },
     "options": [
+     "Morula",
      "Blastocyst",
      "Zygote",
-     "Morula",
      "Gastrula"
     ],
-    "correct": 2
+    "correct": 0
    },
    {
     "id": "q016",
@@ -967,6 +971,7 @@ const sections = [
     "text": "Odontoblasts (dentin) and pulp fibroblasts are derived from:",
     "why": "Ameloblasts (enamel) come from surface ectoderm; odontoblasts and pulp from neural crest.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Neural crest cells"
@@ -981,18 +986,19 @@ const sections = [
      ]
     },
     "options": [
-     "Neural crest cells",
      "Paraxial mesoderm",
      "Endoderm",
-     "Surface ectoderm"
+     "Surface ectoderm",
+     "Neural crest cells"
     ],
-    "correct": 0
+    "correct": 3
    },
    {
     "id": "q020",
     "text": "Ameloblasts are derived from:",
     "why": "Enamel = ectoderm; dentin/pulp = neural crest. They interact, so ectodermal defects can affect dentin.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Surface ectoderm"
@@ -1012,11 +1018,11 @@ const sections = [
     },
     "options": [
      "Paraxial mesoderm",
-     "Surface ectoderm",
      "Endoderm",
+     "Surface ectoderm",
      "Neural crest cells"
     ],
-    "correct": 1
+    "correct": 2
    },
    {
     "id": "q021",
@@ -1083,11 +1089,11 @@ const sections = [
     },
     "options": [
      "Rhombomeres r4, r5 and r6",
-     "Midbrain and rhombomeres r1, r2, r3",
      "Midbrain and rhombomere r1 only",
+     "Midbrain and rhombomeres r1, r2, r3",
      "Forebrain and midbrain only"
     ],
-    "correct": 1
+    "correct": 2
    },
    {
     "id": "q023",
@@ -1107,11 +1113,11 @@ const sections = [
     },
     "options": [
      "Hindbrain only",
-     "Midbrain and r1–r3",
      "Forebrain and midbrain",
+     "Midbrain and r1–r3",
      "Midbrain and r1"
     ],
-    "correct": 2
+    "correct": 1
    },
    {
     "id": "q024",
@@ -1137,11 +1143,11 @@ const sections = [
     },
     "options": [
      "Week 8",
-     "Week 4",
      "Week 10",
-     "Week 2"
+     "Week 2",
+     "Week 4"
     ],
-    "correct": 1
+    "correct": 3
    },
    {
     "id": "q025",
@@ -1197,10 +1203,10 @@ const sections = [
     "options": [
      "CN X (vagus)",
      "CN IX (glossopharyngeal)",
-     "CN VII (facial)",
-     "CN V (trigeminal)"
+     "CN V (trigeminal)",
+     "CN VII (facial)"
     ],
-    "correct": 3
+    "correct": 2
    },
    {
     "id": "q027",
@@ -1251,11 +1257,11 @@ const sections = [
     },
     "options": [
      "CN VII (facial)",
-     "CN IX (glossopharyngeal)",
      "CN X (vagus)",
+     "CN IX (glossopharyngeal)",
      "CN V (trigeminal)"
     ],
-    "correct": 1
+    "correct": 2
    },
    {
     "id": "q029",
@@ -1282,17 +1288,18 @@ const sections = [
     },
     "options": [
      "Arch 6",
-     "Arch 4",
      "Arch 5",
+     "Arch 4",
      "Arch 3"
     ],
-    "correct": 2
+    "correct": 1
    },
    {
     "id": "q030",
     "text": "What happens to Meckel's cartilage in forming the mandible?",
     "why": "Meckel's cartilage only holds the space; bone forms lateral to it without replacing it.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "It resorbs; the mandible forms beside it"
@@ -1314,12 +1321,12 @@ const sections = [
      ]
     },
     "options": [
-     "It becomes the stylohyoid ligament",
      "It resorbs; the mandible forms beside it",
+     "It becomes the stylohyoid ligament",
      "It ossifies directly to form the mandibular body",
      "It becomes the condylar cartilage of the mandible"
     ],
-    "correct": 1
+    "correct": 0
    },
    {
     "id": "q031",
@@ -1361,6 +1368,7 @@ const sections = [
     "text": "The stapes is derived from:",
     "why": "Malleus and incus from arch I; stapes from arch II.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Pharyngeal arch II (Reichert's cartilage)"
@@ -1384,11 +1392,11 @@ const sections = [
     },
     "options": [
      "Pharyngeal arch III",
-     "Pharyngeal arch I (Meckel's cartilage)",
      "Pharyngeal arch II (Reichert's cartilage)",
+     "Pharyngeal arch I (Meckel's cartilage)",
      "The first pharyngeal pouch"
     ],
-    "correct": 2
+    "correct": 1
    },
    {
     "id": "q033",
@@ -1481,11 +1489,11 @@ const sections = [
     },
     "options": [
      "Arch IV",
-     "Arch III",
      "Arch I",
+     "Arch III",
      "Arch II"
     ],
-    "correct": 1
+    "correct": 2
    },
    {
     "id": "q036",
@@ -1510,12 +1518,12 @@ const sections = [
      ]
     },
     "options": [
+     "Arch III",
      "Arch I",
      "Arch IV and VI",
-     "Arch II",
-     "Arch III"
+     "Arch II"
     ],
-    "correct": 3
+    "correct": 0
    },
    {
     "id": "q037",
@@ -1538,11 +1546,11 @@ const sections = [
     },
     "options": [
      "Arches I and II",
-     "Arches IV and VI",
      "Arches II and III",
+     "Arches IV and VI",
      "Arch III only"
     ],
-    "correct": 1
+    "correct": 2
    },
    {
     "id": "q038",
@@ -1568,12 +1576,12 @@ const sections = [
      ]
     },
     "options": [
+     "Pouch 3",
      "Pouch 4",
      "Pouch 1",
-     "Pouch 3",
      "Pouch 2"
     ],
-    "correct": 2
+    "correct": 0
    },
    {
     "id": "q039",
@@ -1600,12 +1608,12 @@ const sections = [
      ]
     },
     "options": [
-     "Tympanic cavity, auditory tube and mastoid antrum",
      "Superior parathyroids and the thymus",
      "External auditory meatus and auricle",
-     "Palatine tonsil crypts and their lining"
+     "Palatine tonsil crypts and their lining",
+     "Tympanic cavity, auditory tube and mastoid antrum"
     ],
-    "correct": 0
+    "correct": 3
    },
    {
     "id": "q040",
@@ -1625,18 +1633,19 @@ const sections = [
      ]
     },
     "options": [
-     "External auditory meatus",
      "Cervical sinus",
      "Auditory (Eustachian) tube",
+     "External auditory meatus",
      "Tympanic membrane"
     ],
-    "correct": 0
+    "correct": 2
    },
    {
     "id": "q041",
     "text": "The philtrum of the upper lip is formed by the:",
     "why": "Key word: philtrum = medial nasal process (intermaxillary segment).",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Medial nasal processes"
@@ -1655,12 +1664,12 @@ const sections = [
      ]
     },
     "options": [
-     "Mandibular processes",
      "Medial nasal processes",
+     "Mandibular processes",
      "Maxillary processes",
      "Lateral nasal processes"
     ],
-    "correct": 1
+    "correct": 0
    },
    {
     "id": "q042",
@@ -1687,12 +1696,12 @@ const sections = [
      ]
     },
     "options": [
-     "Medial nasal and maxillary prominences",
      "Lateral and medial nasal prominences",
      "Frontonasal and mandibular prominences",
-     "Lateral nasal and maxillary prominences"
+     "Lateral nasal and maxillary prominences",
+     "Medial nasal and maxillary prominences"
     ],
-    "correct": 0
+    "correct": 3
    },
    {
     "id": "q043",
@@ -1712,11 +1721,11 @@ const sections = [
     },
     "options": [
      "Frontonasal prominence only",
-     "Lateral nasal prominences",
      "Maxillary prominences",
+     "Lateral nasal prominences",
      "Medial nasal prominences"
     ],
-    "correct": 1
+    "correct": 2
    },
    {
     "id": "q044",
@@ -1741,12 +1750,12 @@ const sections = [
      ]
     },
     "options": [
-     "Medial nasal prominences (intermaxillary segment)",
      "Maxillary prominences (lateral palatal shelves)",
+     "Medial nasal prominences (intermaxillary segment)",
      "Mandibular prominences (first arch floor)",
      "Frontonasal prominence and nasal septum"
     ],
-    "correct": 1
+    "correct": 0
    },
    {
     "id": "q045",
@@ -1770,18 +1779,19 @@ const sections = [
      ]
     },
     "options": [
-     "Fusion of the medial ends of the mandibular prominences",
      "The second pharyngeal arch",
+     "Fusion of the medial ends of the mandibular prominences",
      "The frontonasal prominence",
      "Fusion of the maxillary and mandibular prominences"
     ],
-    "correct": 0
+    "correct": 1
    },
    {
     "id": "q046",
     "text": "Which is the most common facial cleft?",
     "why": "Lateral cleft lip is most common; midline cleft lip almost never occurs.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Lateral cleft lip"
@@ -1803,16 +1813,17 @@ const sections = [
     "options": [
      "Macrostomia",
      "Oblique facial cleft",
-     "Midline cleft lip",
-     "Lateral cleft lip"
+     "Lateral cleft lip",
+     "Midline cleft lip"
     ],
-    "correct": 3
+    "correct": 2
    },
    {
     "id": "q047",
     "text": "A lateral cleft lip results from failure of fusion between:",
     "why": "Oblique cleft = LNP/MP; macrostomia = MP/mandibular; midline = the two MNPs.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Medial nasal process and maxillary process"
@@ -1836,10 +1847,10 @@ const sections = [
     "options": [
      "The two medial nasal processes",
      "Lateral nasal process and maxillary process",
-     "Maxillary and mandibular processes",
-     "Medial nasal process and maxillary process"
+     "Medial nasal process and maxillary process",
+     "Maxillary and mandibular processes"
     ],
-    "correct": 3
+    "correct": 2
    },
    {
     "id": "q048",
@@ -1898,11 +1909,11 @@ const sections = [
     },
     "options": [
      "The two mandibular processes",
-     "Maxillary and mandibular processes",
      "Lateral nasal and maxillary processes",
-     "Medial nasal and maxillary processes"
+     "Medial nasal and maxillary processes",
+     "Maxillary and mandibular processes"
     ],
-    "correct": 1
+    "correct": 3
    },
    {
     "id": "q050",
@@ -1926,12 +1937,12 @@ const sections = [
      ]
     },
     "options": [
+     "Left side, about 2:1",
      "Equally on both sides",
      "Left side, about 5:1",
-     "Right side, about 2:1",
-     "Left side, about 2:1"
+     "Right side, about 2:1"
     ],
-    "correct": 3
+    "correct": 0
    },
    {
     "id": "q051",
@@ -1951,12 +1962,12 @@ const sections = [
      ]
     },
     "options": [
+     "1 in 1,200 births",
      "1 in 50,000 births",
      "1 in 120 births",
-     "1 in 12,000 births",
-     "1 in 1,200 births"
+     "1 in 12,000 births"
     ],
-    "correct": 3
+    "correct": 0
    },
    {
     "id": "q052",
@@ -1978,11 +1989,11 @@ const sections = [
     },
     "options": [
      "Correcting the philtral column length",
+     "Making the nostrils symmetric",
      "Restoring the vermilion border",
-     "Closing the lip without a visible scar",
-     "Making the nostrils symmetric"
+     "Closing the lip without a visible scar"
     ],
-    "correct": 3
+    "correct": 1
    },
    {
     "id": "q053",
@@ -2028,10 +2039,10 @@ const sections = [
     "options": [
      "It allows the eyes to move toward the midline",
      "It triggers ossification of the cranial base",
-     "Otherwise the mandible is compressed and can't grow well",
-     "It lets the nasal pits open into the oral cavity"
+     "It lets the nasal pits open into the oral cavity",
+     "Otherwise the mandible is compressed and can't grow well"
     ],
-    "correct": 2
+    "correct": 3
    },
    {
     "id": "q055",
@@ -2113,10 +2124,10 @@ const sections = [
     "options": [
      "At the uvula, then zips forward",
      "At the junction of hard and soft palate, then zips forward only",
-     "At the incisive papilla, then zips backward only",
-     "Just distal to the incisive foramen, then zips forward and back"
+     "Just distal to the incisive foramen, then zips forward and back",
+     "At the incisive papilla, then zips backward only"
     ],
-    "correct": 3
+    "correct": 2
    },
    {
     "id": "q058",
@@ -2137,12 +2148,12 @@ const sections = [
      ]
     },
     "options": [
-     "Failure of palatal shelf fusion",
      "Failure of the medial nasal processes to fuse with the maxillary processes",
      "Failure of the nasal placodes to invaginate",
+     "Failure of palatal shelf fusion",
      "Failure of the mandibular prominences to fuse in the midline"
     ],
-    "correct": 0
+    "correct": 2
    },
    {
     "id": "q059",
@@ -2165,16 +2176,17 @@ const sections = [
     "options": [
      "Refer for immediate uvuloplasty",
      "Take a CBCT to rule out a mesiodens",
-     "Palpate the mid-palatal suture for a hidden cleft",
-     "Begin rapid palatal expansion"
+     "Begin rapid palatal expansion",
+     "Palpate the mid-palatal suture for a hidden cleft"
     ],
-    "correct": 2
+    "correct": 3
    },
    {
     "id": "q060",
     "text": "According to lecture, why is palatal expansion difficult after about age 15?",
     "why": "Lecture: the mid-palatal suture isn't fully fused until ~the 3rd decade; most resistance comes from circummaxillary sutures.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Interlocking suture plus circummaxillary resistance"
@@ -2191,12 +2203,12 @@ const sections = [
      ]
     },
     "options": [
+     "Interlocking suture plus circummaxillary resistance",
      "The mid-palatal suture is completely fused by age 15",
      "The maxillary sinus fills the palatal vault",
-     "Interlocking suture plus circummaxillary resistance",
      "The palatal mucosa becomes too thick to stretch"
     ],
-    "correct": 2
+    "correct": 0
    },
    {
     "id": "q061",
@@ -2218,11 +2230,11 @@ const sections = [
     },
     "options": [
      "The periodontal ligament of the anchor teeth",
+     "The sutures around the maxilla (e.g., nasomaxillary)",
      "The palatal mucosa",
-     "The mid-palatal suture alone",
-     "The sutures around the maxilla (e.g., nasomaxillary)"
+     "The mid-palatal suture alone"
     ],
-    "correct": 3
+    "correct": 1
    },
    {
     "id": "q062",
@@ -2242,12 +2254,12 @@ const sections = [
      ]
     },
     "options": [
-     "The maxillary canine is about to erupt into the cleft site",
      "The primary palate stops growing and ossifying at age 11",
      "The mid-palatal suture fuses completely at about age 11",
+     "The maxillary canine is about to erupt into the cleft site",
      "Speech development is complete by about age 11"
     ],
-    "correct": 0
+    "correct": 2
    },
    {
     "id": "q063",
@@ -2274,12 +2286,12 @@ const sections = [
      ]
     },
     "options": [
-     "About 6 months",
      "About 2 years",
+     "About 6 months",
      "About 6 weeks",
      "About 2 weeks"
     ],
-    "correct": 0
+    "correct": 1
    },
    {
     "id": "q064",
@@ -2299,12 +2311,12 @@ const sections = [
      ]
     },
     "options": [
-     "Pierre Robin sequence",
      "Cleidocranial dysplasia",
+     "Pierre Robin sequence",
      "Ectodermal dysplasia",
      "Crouzon syndrome"
     ],
-    "correct": 0
+    "correct": 1
    },
    {
     "id": "q065",
@@ -2332,12 +2344,12 @@ const sections = [
      ]
     },
     "options": [
+     "Pharyngeal arch I",
      "Occipital myotomes",
      "Pharyngeal arch IV",
-     "Pharyngeal arch II",
-     "Pharyngeal arch I"
+     "Pharyngeal arch II"
     ],
-    "correct": 3
+    "correct": 0
    },
    {
     "id": "q066",
@@ -2360,12 +2372,12 @@ const sections = [
      ]
     },
     "options": [
+     "Pharyngeal arch III",
      "Occipital myotomes",
      "Pharyngeal arch VI",
-     "Pharyngeal arch III",
      "Pharyngeal arch I"
     ],
-    "correct": 2
+    "correct": 0
    },
    {
     "id": "q067",
@@ -2389,10 +2401,10 @@ const sections = [
     "options": [
      "Pharyngeal arch II mesenchyme",
      "Cranial neural crest cells",
-     "Occipital myotomes",
-     "Pharyngeal arch I mesenchyme"
+     "Pharyngeal arch I mesenchyme",
+     "Occipital myotomes"
     ],
-    "correct": 2
+    "correct": 3
    },
    {
     "id": "q068",
@@ -2414,10 +2426,10 @@ const sections = [
     "options": [
      "Foliate",
      "Circumvallate",
-     "Fungiform",
-     "Filiform"
+     "Filiform",
+     "Fungiform"
     ],
-    "correct": 3
+    "correct": 2
    },
    {
     "id": "q069",
@@ -2448,16 +2460,17 @@ const sections = [
     "options": [
      "CN IX (glossopharyngeal)",
      "CN VII (chorda tympani)",
-     "CN V (trigeminal)",
-     "CN XII (hypoglossal)"
+     "CN XII (hypoglossal)",
+     "CN V (trigeminal)"
     ],
-    "correct": 2
+    "correct": 3
    },
    {
     "id": "q070",
     "text": "Taste from the anterior two-thirds of the tongue is carried by:",
     "why": "Taste: anterior 2/3 = VII; posterior 1/3 and circumvallate papillae = IX.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "CN VII (chorda tympani)"
@@ -2475,12 +2488,12 @@ const sections = [
      ]
     },
     "options": [
+     "CN VII (chorda tympani)",
      "CN IX (glossopharyngeal)",
      "CN X (vagus)",
-     "CN XII (hypoglossal)",
-     "CN VII (chorda tympani)"
+     "CN XII (hypoglossal)"
     ],
-    "correct": 3
+    "correct": 0
    },
    {
     "id": "q071",
@@ -2503,18 +2516,19 @@ const sections = [
      ]
     },
     "options": [
-     "CN IX (glossopharyngeal)",
      "CN X (vagus)",
+     "CN IX (glossopharyngeal)",
      "CN VII (chorda tympani)",
      "CN V (trigeminal)"
     ],
-    "correct": 0
+    "correct": 1
    },
    {
     "id": "q072",
     "text": "Which tongue muscle is NOT innervated by CN XII?",
     "why": "Palatoglossus = CN X; all other tongue muscles = XII.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Palatoglossus"
@@ -2540,6 +2554,7 @@ const sections = [
     "text": "Which bones of the skull are derived from mesoderm rather than neural crest?",
     "why": "\"Oops\": Occipital and Parietal, behind the coronal suture/sella turcica, are mesoderm.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Occipital and parietal"
@@ -2557,11 +2572,11 @@ const sections = [
     },
     "options": [
      "Mandible and temporal squama",
+     "Occipital and parietal",
      "Maxilla and zygoma",
-     "Frontal and nasal",
-     "Occipital and parietal"
+     "Frontal and nasal"
     ],
-    "correct": 3
+    "correct": 1
    },
    {
     "id": "q074",
@@ -2582,17 +2597,18 @@ const sections = [
     },
     "options": [
      "The foramen magnum / clivus",
-     "The lambdoid suture / inion",
      "The coronal suture / sella turcica",
+     "The lambdoid suture / inion",
      "The sagittal suture / vertex"
     ],
-    "correct": 2
+    "correct": 1
    },
    {
     "id": "q075",
     "text": "The mandible forms by:",
     "why": "Body is intramembranous; condyle is endochondral; Meckel's cartilage does not become bone.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Both: condyle endochondral, rest intramembranous"
@@ -2606,12 +2622,12 @@ const sections = [
      ]
     },
     "options": [
-     "Both: condyle endochondral, rest intramembranous",
      "Ossification of Meckel's cartilage",
      "Intramembranous ossification only",
-     "Endochondral ossification only"
+     "Endochondral ossification only",
+     "Both: condyle endochondral, rest intramembranous"
     ],
-    "correct": 0
+    "correct": 3
    },
    {
     "id": "q076",
@@ -2713,12 +2729,12 @@ const sections = [
      ]
     },
     "options": [
-     "Neural crest ectoderm",
      "Endoderm",
      "Paraxial mesoderm only",
-     "Occipital somites"
+     "Occipital somites",
+     "Neural crest ectoderm"
     ],
-    "correct": 0
+    "correct": 3
    },
    {
     "id": "q079",
@@ -2736,10 +2752,10 @@ const sections = [
     "options": [
      "True before week 8 only",
      "True",
-     "False",
-     "True for the ramus only"
+     "True for the ramus only",
+     "False"
     ],
-    "correct": 2
+    "correct": 3
    },
    {
     "id": "q080",
@@ -2781,12 +2797,12 @@ const sections = [
      ]
     },
     "options": [
-     "Ameloblasts",
      "Pulp fibroblasts",
      "Odontoblasts",
+     "Ameloblasts",
      "Melanocytes"
     ],
-    "correct": 0
+    "correct": 2
    },
    {
     "id": "q082",
@@ -2808,10 +2824,10 @@ const sections = [
     "options": [
      "Malleus",
      "Mylohyoid muscle",
-     "Stapes",
-     "Incus"
+     "Incus",
+     "Stapes"
     ],
-    "correct": 2
+    "correct": 3
    },
    {
     "id": "q083",
@@ -2863,18 +2879,19 @@ const sections = [
      ]
     },
     "options": [
-     "Make every patient Class I skeletally",
      "Normalize the maxillary-to-mandibular arch relationship",
+     "Make every patient Class I skeletally",
      "Extract premolars to relieve any crowding",
      "Align every tooth to an ideal arch form regardless of the jaws"
     ],
-    "correct": 1
+    "correct": 0
    },
    {
     "id": "q085",
     "text": "Without surgery, the skeletal relationship between the maxilla and mandible can only be changed by:",
     "why": "Orthodontics moves teeth within the arches; only growth or surgery changes the jaws.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Growth"
@@ -2890,11 +2907,11 @@ const sections = [
     },
     "options": [
      "Tooth movement",
-     "Growth",
      "Extractions",
-     "Interproximal reduction"
+     "Interproximal reduction",
+     "Growth"
     ],
-    "correct": 1
+    "correct": 3
    },
    {
     "id": "q086",
@@ -2914,18 +2931,19 @@ const sections = [
      ]
     },
     "options": [
+     "Slight deviations from normal growth",
      "Pathologic disease processes in the jaws",
      "Trauma to the face during childhood",
-     "Inherited craniofacial syndromes",
-     "Slight deviations from normal growth"
+     "Inherited craniofacial syndromes"
     ],
-    "correct": 3
+    "correct": 0
    },
    {
     "id": "q087",
     "text": "Which is an example of a GROWTH CENTER?",
     "why": "A growth center has independent, genetically controlled growth. Sutures are growth sites only.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Synchondrosis"
@@ -3015,6 +3033,7 @@ const sections = [
     "text": "Modeling differs from remodeling in that modeling:",
     "why": "Modeling = growth (sculpting); remodeling = coupled turnover with no net gain or loss.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Is resorption OR formation on different surfaces that changes shape and size"
@@ -3055,12 +3074,12 @@ const sections = [
      ]
     },
     "options": [
-     "Coupled osteoclast resorption then osteoblast formation at the same site",
      "Bone deposition that increases bone mass",
      "Independent formation on one surface and resorption on another",
-     "Bone formation that replaces a cartilage model"
+     "Bone formation that replaces a cartilage model",
+     "Coupled osteoclast resorption then osteoblast formation at the same site"
     ],
-    "correct": 0
+    "correct": 3
    },
    {
     "id": "q092",
@@ -3083,17 +3102,18 @@ const sections = [
     },
     "options": [
      "It lacks osteoblasts inside the matrix",
-     "Its matrix is calcified, so it can only grow on surfaces (appositionally)",
      "It has no blood supply inside",
+     "Its matrix is calcified, so it can only grow on surfaces (appositionally)",
      "It is surrounded by periosteum that blocks expansion"
     ],
-    "correct": 1
+    "correct": 2
    },
    {
     "id": "q093",
     "text": "Which synchondrosis is the primary growth site of the cranial base?",
     "why": "Spheno-occipital closes around adolescence (12–15/16 y), earlier in females.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Spheno-occipital"
@@ -3111,10 +3131,10 @@ const sections = [
     "options": [
      "Spheno-ethmoidal",
      "Intraoccipital",
-     "Intersphenoid",
-     "Spheno-occipital"
+     "Spheno-occipital",
+     "Intersphenoid"
     ],
-    "correct": 3
+    "correct": 2
    },
    {
     "id": "q094",
@@ -3138,12 +3158,12 @@ const sections = [
      ]
     },
     "options": [
-     "12–15 years (earlier in females)",
      "Before birth (in both sexes)",
+     "12–15 years (earlier in females)",
      "2–3 years (earlier in males)",
      "6–7 years (earlier in females)"
     ],
-    "correct": 0
+    "correct": 1
    },
    {
     "id": "q095",
@@ -3169,11 +3189,11 @@ const sections = [
     },
     "options": [
      "2 years",
-     "6–7 years",
      "Before birth",
+     "6–7 years",
      "12–15 years"
     ],
-    "correct": 1
+    "correct": 2
    },
    {
     "id": "q096",
@@ -3222,17 +3242,18 @@ const sections = [
     },
     "options": [
      "Unidirectional, like the condyle",
-     "Bidirectional",
      "Controlled entirely by brain growth",
+     "Bidirectional",
      "Appositional only"
     ],
-    "correct": 1
+    "correct": 2
    },
    {
     "id": "q098",
     "text": "A child with achondroplasia has maxillary hypoplasia and a Class III profile mainly because:",
     "why": "The maxilla is normal; secondary displacement from cranial base growth is missing.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Reduced cranial base cartilage growth fails to translate the maxilla forward"
@@ -3249,12 +3270,12 @@ const sections = [
      ]
     },
     "options": [
-     "The palatal shelves fail to fuse in the midline",
      "Reduced cranial base cartilage growth fails to translate the maxilla forward",
+     "The palatal shelves fail to fuse in the midline",
      "The mandible overgrows from excess condylar cartilage",
      "The maxilla itself has abnormal sutures and stops growing"
     ],
-    "correct": 1
+    "correct": 0
    },
    {
     "id": "q099",
@@ -3305,6 +3326,7 @@ const sections = [
     "text": "Anterior growth of the cranial base carrying the nasomaxillary complex forward is an example of:",
     "why": "Secondary = moved by an adjacent bone's growth. Primary = moved by its own growth.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Secondary displacement"
@@ -3380,17 +3402,18 @@ const sections = [
     },
     "options": [
      "Downward and backward",
-     "Straight forward only",
      "Downward and forward",
+     "Straight forward only",
      "Upward and backward"
     ],
-    "correct": 2
+    "correct": 1
    },
    {
     "id": "q103",
     "text": "After what age is the anterior cranial base considered stable for superimposition?",
     "why": "Frontal/cribriform remodeling done at 4 y; spheno-ethmoidal fusion 6–7 y.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "About 6–7 years"
@@ -3412,10 +3435,10 @@ const sections = [
     "options": [
      "About 2 years",
      "About 12 years",
-     "About 6–7 years",
-     "About 18 years"
+     "About 18 years",
+     "About 6–7 years"
     ],
-    "correct": 2
+    "correct": 3
    },
    {
     "id": "q104",
@@ -3429,12 +3452,12 @@ const sections = [
      "fuzzy": true
     },
     "options": [
-     "Blue, with the post-treatment tracing in green",
      "Black, with the post-treatment tracing in red",
+     "Blue, with the post-treatment tracing in green",
      "Red, with the post-treatment tracing in blue",
      "Red, with the post-treatment tracing in black"
     ],
-    "correct": 1
+    "correct": 0
    },
    {
     "id": "q105",
@@ -3454,11 +3477,11 @@ const sections = [
     },
     "options": [
      "Floor of sella (stable at birth)",
-     "Posterior wall (stable at about 5–6 years)",
      "Anterior wall (stable at about 5–6 years)",
+     "Posterior wall (stable at about 5–6 years)",
      "Dorsum sellae (stable at about 12 years)"
     ],
-    "correct": 2
+    "correct": 1
    },
    {
     "id": "q106",
@@ -3479,11 +3502,11 @@ const sections = [
     },
     "options": [
      "Remodeling of the cribriform plate",
+     "Expansion of the frontal sinus",
      "Growth at the spheno-occipital synchondrosis",
-     "Growth at the fronto-ethmoidal suture",
-     "Expansion of the frontal sinus"
+     "Growth at the fronto-ethmoidal suture"
     ],
-    "correct": 3
+    "correct": 1
    },
    {
     "id": "q107",
@@ -3504,11 +3527,11 @@ const sections = [
     },
     "options": [
      "110°",
+     "125–130°",
      "90–100°",
-     "145–155°",
-     "125–130°"
+     "145–155°"
     ],
-    "correct": 3
+    "correct": 1
    },
    {
     "id": "q108",
@@ -3524,12 +3547,12 @@ const sections = [
      "fuzzy": false
     },
     "options": [
-     "True",
      "False; only after the spheno-occipital synchondrosis closes",
      "False; it is stable from birth",
-     "False"
+     "False",
+     "True"
     ],
-    "correct": 0
+    "correct": 3
    },
    {
     "id": "q109",
@@ -3545,12 +3568,12 @@ const sections = [
      "fuzzy": false
     },
     "options": [
-     "False",
      "True in the cranial base only",
+     "False",
      "True",
      "True in the alveolar process only"
     ],
-    "correct": 0
+    "correct": 1
    },
    {
     "id": "q110",
@@ -3570,12 +3593,12 @@ const sections = [
      ]
     },
     "options": [
+     "Achondroplasia",
      "Treacher Collins syndrome",
      "Fetal alcohol syndrome",
-     "Pierre Robin sequence",
-     "Achondroplasia"
+     "Pierre Robin sequence"
     ],
-    "correct": 3
+    "correct": 0
    }
   ]
  },
@@ -3609,17 +3632,18 @@ const sections = [
     },
     "options": [
      "Sella, nasion, B point",
-     "Nasion, A point, pogonion (N-A-Pog)",
      "Soft tissue nasion, subnasale, soft tissue pogonion",
+     "Nasion, A point, pogonion (N-A-Pog)",
      "Soft tissue nasion, pronasale, soft tissue pogonion"
     ],
-    "correct": 1
+    "correct": 2
    },
    {
     "id": "q112",
     "text": "From childhood to adulthood, SKELETAL facial convexity:",
     "why": "The mandible catches up skeletally; soft tissue doesn't follow.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Decreases (the profile straightens)"
@@ -3640,16 +3664,17 @@ const sections = [
     "options": [
      "Increases",
      "Increases then decreases",
-     "Decreases (the profile straightens)",
-     "Stays stable after age 6"
+     "Stays stable after age 6",
+     "Decreases (the profile straightens)"
     ],
-    "correct": 2
+    "correct": 3
    },
    {
     "id": "q113",
     "text": "Soft tissue convexity WITHOUT the nose (N'-Sn'-Pog') after age 6:",
     "why": "So don't tell parents the mandible will \"catch up\"; they only see soft tissue.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Stays stable"
@@ -3665,18 +3690,19 @@ const sections = [
      ]
     },
     "options": [
+     "Stays stable",
      "Increases steadily",
      "Decreases rapidly",
-     "Stays stable",
      "Decreases steadily"
     ],
-    "correct": 2
+    "correct": 0
    },
    {
     "id": "q114",
     "text": "Soft tissue convexity WITH the nose (N'-Pro'-Pog') from 3 years to adulthood:",
     "why": "The nose keeps growing; it's the biggest-growing facial structure.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Increases"
@@ -3695,11 +3721,11 @@ const sections = [
     },
     "options": [
      "Decreases",
-     "Stays stable",
      "Increases",
+     "Stays stable",
      "Decreases then stays stable"
     ],
-    "correct": 2
+    "correct": 1
    },
    {
     "id": "q115",
@@ -3746,12 +3772,12 @@ const sections = [
      ]
     },
     "options": [
+     "Increases about 6–7 mm",
      "Increases about 2–3 mm",
      "Decreases about 1–2 mm",
-     "Increases about 6–7 mm",
      "Stays the same"
     ],
-    "correct": 2
+    "correct": 0
    },
    {
     "id": "q117",
@@ -3774,11 +3800,11 @@ const sections = [
     },
     "options": [
      "Increases about 2–3 mm",
-     "Decreases about 1–2 mm",
      "Increases about 4–5 mm",
+     "Decreases about 1–2 mm",
      "Increases about 6–7 mm"
     ],
-    "correct": 1
+    "correct": 2
    },
    {
     "id": "q118",
@@ -3804,17 +3830,18 @@ const sections = [
     },
     "options": [
      "Stays the same",
+     "Increases about 2–3 mm",
      "Increases about 6–7 mm",
-     "Decreases about 1–2 mm",
-     "Increases about 2–3 mm"
+     "Decreases about 1–2 mm"
     ],
-    "correct": 3
+    "correct": 1
    },
    {
     "id": "q119",
     "text": "The normal E-plane to upper lip distance at age 12 is:",
     "why": "Upper lip: −2 at 12 y, −4 at 18 y. Treating a child to the adult −4 makes the face dish in as the nose grows.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "−2 mm"
@@ -3834,17 +3861,18 @@ const sections = [
     },
     "options": [
      "−6 mm",
-     "0 mm",
      "−2 mm",
+     "0 mm",
      "−4 mm"
     ],
-    "correct": 2
+    "correct": 1
    },
    {
     "id": "q120",
     "text": "The normal E-plane to upper lip distance at age 18 is:",
     "why": "Commercial software uses −4 (adult); kids are −2.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "−4 mm"
@@ -3863,12 +3891,12 @@ const sections = [
      ]
     },
     "options": [
-     "−4 mm",
      "−2 mm",
      "−6 mm",
+     "−4 mm",
      "−1 mm"
     ],
-    "correct": 0
+    "correct": 2
    },
    {
     "id": "q121",
@@ -3894,10 +3922,10 @@ const sections = [
     "options": [
      "−2 mm",
      "−3 mm",
-     "−1 mm",
-     "−4 mm"
+     "−4 mm",
+     "−1 mm"
     ],
-    "correct": 2
+    "correct": 3
    },
    {
     "id": "q122",
@@ -3951,12 +3979,12 @@ const sections = [
      ]
     },
     "options": [
+     "The nose keeps growing, so the face dishes in",
      "The mandible will grow and close the space",
      "The upper lip will become everted",
-     "The nose keeps growing, so the face dishes in",
      "The lips will thicken and cover the incisor crowns"
     ],
-    "correct": 2
+    "correct": 0
    },
    {
     "id": "q124",
@@ -3976,12 +4004,12 @@ const sections = [
      ]
     },
     "options": [
-     "110°",
      "80°",
      "130°",
+     "110°",
      "150°"
     ],
-    "correct": 0
+    "correct": 2
    },
    {
     "id": "q125",
@@ -4041,6 +4069,7 @@ const sections = [
     "text": "What is the closure sequence of the fontanelles?",
     "why": "PSMA: \"don't piss the mama\". All closed by about 18 months.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Posterior → sphenoidal → mastoid → anterior"
@@ -4050,12 +4079,12 @@ const sections = [
      "ttext": "List the fontanelles in order of closure, first to last."
     },
     "options": [
-     "Posterior → sphenoidal → mastoid → anterior",
      "Posterior → anterior → sphenoidal → mastoid",
      "Anterior → mastoid → sphenoidal → posterior",
-     "Sphenoidal → posterior → anterior → mastoid"
+     "Sphenoidal → posterior → anterior → mastoid",
+     "Posterior → sphenoidal → mastoid → anterior"
     ],
-    "correct": 0
+    "correct": 3
    },
    {
     "id": "q128",
@@ -4077,12 +4106,12 @@ const sections = [
      ]
     },
     "options": [
+     "1–3 months after birth",
      "6 months after birth",
      "7–19 months after birth",
-     "6–18 months after birth",
-     "1–3 months after birth"
+     "6–18 months after birth"
     ],
-    "correct": 3
+    "correct": 0
    },
    {
     "id": "q129",
@@ -4104,11 +4133,11 @@ const sections = [
     },
     "options": [
      "1–3 months after birth",
-     "7–19 months after birth",
      "6 months after birth",
+     "7–19 months after birth",
      "3–4 years"
     ],
-    "correct": 1
+    "correct": 2
    },
    {
     "id": "q130",
@@ -4129,12 +4158,12 @@ const sections = [
      ]
     },
     "options": [
-     "On the forehead above the nasion",
      "On the top of the head",
+     "On the forehead above the nasion",
      "At the back of the head",
      "On the side of the head behind the ear"
     ],
-    "correct": 1
+    "correct": 0
    },
    {
     "id": "q131",
@@ -4156,17 +4185,18 @@ const sections = [
     },
     "options": [
      "Fusion of the mid-palatal suture before birth",
-     "Delayed closure of the fontanelles",
      "Premature fusion of cranial sutures",
+     "Delayed closure of the fontanelles",
      "Absence of the cranial base synchondroses"
     ],
-    "correct": 2
+    "correct": 1
    },
    {
     "id": "q132",
     "text": "A long, narrow (dolichocephalic) skull results from premature fusion of which suture?",
     "why": "\"Follow your hands to the deficiency\": the narrowing is transverse, so the fused suture runs front-to-back.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Sagittal"
@@ -4180,12 +4210,12 @@ const sections = [
      ]
     },
     "options": [
-     "Sagittal",
      "Metopic",
      "Coronal",
-     "Lambdoid"
+     "Lambdoid",
+     "Sagittal"
     ],
-    "correct": 0
+    "correct": 3
    },
    {
     "id": "q133",
@@ -4213,17 +4243,18 @@ const sections = [
     },
     "options": [
      "Upward and backward",
-     "Downward and forward",
      "Straight forward",
+     "Downward and forward",
      "Downward and backward"
     ],
-    "correct": 1
+    "correct": 2
    },
    {
     "id": "q134",
     "text": "Where is bone actually added as the maxilla grows?",
     "why": "The maxilla doesn't grow forward; it relocates posteriorly and is pushed down and forward.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Posterior and superior (articular) margins"
@@ -4267,12 +4298,12 @@ const sections = [
      "fuzzy": false
     },
     "options": [
-     "About 1/3 (2/3 is growth)",
      "Nearly all of it",
      "About 1/2",
-     "About 2/3 (1/3 is growth)"
+     "About 2/3 (1/3 is growth)",
+     "About 1/3 (2/3 is growth)"
     ],
-    "correct": 0
+    "correct": 3
    },
    {
     "id": "q136",
@@ -4296,12 +4327,12 @@ const sections = [
      ]
     },
     "options": [
-     "Resorption area",
      "Deposition area",
+     "Resorption area",
      "Site of interstitial growth",
      "Stable area"
     ],
-    "correct": 0
+    "correct": 1
    },
    {
     "id": "q137",
@@ -4325,17 +4356,18 @@ const sections = [
     },
     "options": [
      "Stable area",
-     "Resorption area",
      "Deposition area",
+     "Resorption area",
      "Site of synchondrosis growth"
     ],
-    "correct": 2
+    "correct": 1
    },
    {
     "id": "q138",
     "text": "Based on maxillary growth patterns, buccal expansion of the maxillary anterior and premolar teeth is:",
     "why": "Intercanine expansion is unstable; limited molar expansion (~2 mm) is OK.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Generally bad: the buccal bone there resorbs"
@@ -4408,12 +4440,12 @@ const sections = [
      ]
     },
     "options": [
+     "Resorption",
      "Synchondrosis growth",
      "Apposition",
-     "No change",
-     "Resorption"
+     "No change"
     ],
-    "correct": 3
+    "correct": 0
    },
    {
     "id": "q141",
@@ -4436,18 +4468,19 @@ const sections = [
      ]
     },
     "options": [
+     "Apposition",
      "Resorption",
      "Interstitial growth",
-     "No change",
-     "Apposition"
+     "No change"
     ],
-    "correct": 3
+    "correct": 0
    },
    {
     "id": "q142",
     "text": "The most stable structure of the nasomaxillary complex for superimposition is:",
     "why": "Many papers wrongly use the palate; it isn't stable.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Anterior border of the key ridge"
@@ -4464,11 +4497,11 @@ const sections = [
     },
     "options": [
      "The floor of the nasal cavity",
-     "Anterior border of the key ridge",
      "The palatal plane (ANS to PNS)",
+     "Anterior border of the key ridge",
      "The incisive canal and papilla"
     ],
-    "correct": 1
+    "correct": 2
    },
    {
     "id": "q143",
@@ -4495,10 +4528,10 @@ const sections = [
     "options": [
      "1 mm/year",
      "5 mm/year",
-     "8 mm/year",
-     "3 mm/year"
+     "3 mm/year",
+     "8 mm/year"
     ],
-    "correct": 3
+    "correct": 2
    },
    {
     "id": "q144",
@@ -4523,18 +4556,19 @@ const sections = [
      ]
     },
     "options": [
+     "About 5–5.5 mm/year",
      "About 2 mm/year",
      "About 10 mm/year",
-     "About 3 mm/year",
-     "About 5–5.5 mm/year"
+     "About 3 mm/year"
     ],
-    "correct": 3
+    "correct": 0
    },
    {
     "id": "q145",
     "text": "What is the mean direction of condylar growth in Björk's study?",
     "why": "Anterior-superior on average; backward condylar growth rotates the mandible back (toward Class II).",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "About −6°: upward and slightly forward"
@@ -4557,12 +4591,12 @@ const sections = [
      ]
     },
     "options": [
-     "About −6°: upward and slightly forward",
      "Straight upward (0°)",
      "About −30°: mostly forward",
-     "About +6°: upward and slightly backward"
+     "About +6°: upward and slightly backward",
+     "About −6°: upward and slightly forward"
     ],
-    "correct": 0
+    "correct": 3
    },
    {
     "id": "q146",
@@ -4589,10 +4623,10 @@ const sections = [
     "options": [
      "Mandibular asymmetry",
      "No rotation, only vertical growth",
-     "Forward rotation of the mandible (toward Class III)",
-     "Backward rotation of the mandible (toward Class II)"
+     "Backward rotation of the mandible (toward Class II)",
+     "Forward rotation of the mandible (toward Class III)"
     ],
-    "correct": 3
+    "correct": 2
    },
    {
     "id": "q147",
@@ -4616,12 +4650,12 @@ const sections = [
      ]
     },
     "options": [
-     "Matrix rotation (lower border relative to SN)",
      "Intramatrix rotation (implant line relative to lower border)",
+     "Matrix rotation (lower border relative to SN)",
      "Total rotation (implant line relative to SN)",
      "Condylar rotation"
     ],
-    "correct": 0
+    "correct": 1
    },
    {
     "id": "q148",
@@ -4664,12 +4698,12 @@ const sections = [
      ]
     },
     "options": [
+     "Forward rotation (mandible forward and upward)",
      "Backward rotation (mandible backward and down)",
      "No rotation",
-     "Forward rotation (mandible forward and upward)",
      "Rotation measured from the occlusal plane"
     ],
-    "correct": 2
+    "correct": 0
    },
    {
     "id": "q150",
@@ -4693,17 +4727,18 @@ const sections = [
     },
     "options": [
      "Absent",
-     "Backward then forward",
      "Forward",
+     "Backward then forward",
      "Backward"
     ],
-    "correct": 2
+    "correct": 1
    },
    {
     "id": "q151",
     "text": "A patient's FMA increases during orthodontic treatment. Most likely:",
     "why": "Normal growth gives forward matrix rotation and a decreasing FMA.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "It was caused by the treatment (iatrogenic)"
@@ -4719,12 +4754,12 @@ const sections = [
      ]
     },
     "options": [
+     "It was caused by the treatment (iatrogenic)",
      "It reflects normal growth",
      "It reflects the pubertal growth spurt",
-     "It shows forward mandibular rotation",
-     "It was caused by the treatment (iatrogenic)"
+     "It shows forward mandibular rotation"
     ],
-    "correct": 3
+    "correct": 0
    },
    {
     "id": "q152",
@@ -4851,10 +4886,10 @@ const sections = [
     "options": [
      "To allow the mandible to rotate backward",
      "To widen the intercondylar distance",
-     "To make room for the developing condyle",
-     "To make room for eruption of the permanent molars"
+     "To make room for eruption of the permanent molars",
+     "To make room for the developing condyle"
     ],
-    "correct": 3
+    "correct": 2
    },
    {
     "id": "q157",
@@ -4877,11 +4912,11 @@ const sections = [
     },
     "options": [
      "Growth center",
-     "Resorption area",
      "Stable area",
-     "Deposition area"
+     "Deposition area",
+     "Resorption area"
     ],
-    "correct": 1
+    "correct": 3
    },
    {
     "id": "q158",
@@ -4924,6 +4959,7 @@ const sections = [
     "text": "Between ages 6 and 16, what happens to SNA, SNB and ANB on average?",
     "why": "SNA +0.1°/yr, SNB +0.2°/yr, so ANB = SNA − SNB decreases (the mandible catches up).",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "SNA ↑, SNB ↑ more, ANB ↓",
@@ -4950,12 +4986,12 @@ const sections = [
      "ttext": "From 6 to 16 years, how do SNA, SNB and ANB change on average?"
     },
     "options": [
+     "SNA ↑, SNB ↑ more, ANB ↓",
      "SNA ↑, SNB ↓, ANB ↑",
      "SNA stable, SNB ↑, ANB stable",
-     "SNA ↓, SNB ↑, ANB ↓",
-     "SNA ↑, SNB ↑ more, ANB ↓"
+     "SNA ↓, SNB ↑, ANB ↓"
     ],
-    "correct": 3
+    "correct": 0
    },
    {
     "id": "q160",
@@ -5009,18 +5045,19 @@ const sections = [
      ]
     },
     "options": [
-     "Decreases",
      "Stays the same",
+     "Decreases",
      "Increases",
      "Increases then decreases"
     ],
-    "correct": 0
+    "correct": 1
    },
    {
     "id": "q162",
     "text": "The adolescent growth spurt shows up in which type of facial measurement?",
     "why": "No spurt in angular/AP measures; \"don't worry, SNB will catch up\" isn't supported. Don't over-extrude during the spurt.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Vertical measurements only"
@@ -5034,12 +5071,12 @@ const sections = [
      ]
     },
     "options": [
-     "AP linear measures such as SNB",
      "Vertical measurements only",
+     "AP linear measures such as SNB",
      "All facial measurements equally",
      "Angular measures such as ANB"
     ],
-    "correct": 1
+    "correct": 0
    },
    {
     "id": "q163",
@@ -5097,12 +5134,12 @@ const sections = [
      "fuzzy": false
     },
     "options": [
+     "False",
      "True after age 6",
      "True",
-     "True in males only",
-     "False"
+     "True in males only"
     ],
-    "correct": 3
+    "correct": 0
    }
   ]
  },
@@ -5114,6 +5151,7 @@ const sections = [
     "text": "Which structure is essential for tooth eruption?",
     "why": "Remove the follicle → no eruption; replace the tooth germ with metal but keep the follicle → it erupts.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "The dental follicle"
@@ -5128,12 +5166,12 @@ const sections = [
      ]
     },
     "options": [
-     "The dental follicle",
      "The enamel organ",
      "The periodontal ligament of the primary tooth",
-     "The developing root"
+     "The developing root",
+     "The dental follicle"
     ],
-    "correct": 0
+    "correct": 3
    },
    {
     "id": "q167",
@@ -5156,12 +5194,12 @@ const sections = [
      ]
     },
     "options": [
-     "Osteoclastogenesis and bone resorption",
      "Cementogenesis",
      "Root elongation",
+     "Osteoclastogenesis and bone resorption",
      "Osteogenesis (bone formation)"
     ],
-    "correct": 0
+    "correct": 2
    },
    {
     "id": "q168",
@@ -5185,11 +5223,11 @@ const sections = [
     },
     "options": [
      "Buccal to the primary predecessors",
-     "Lingual to the primary predecessors",
      "Distal to them",
+     "Lingual to the primary predecessors",
      "Directly apical to them in all cases"
     ],
-    "correct": 1
+    "correct": 2
    },
    {
     "id": "q169",
@@ -5222,6 +5260,7 @@ const sections = [
     "text": "What is the usual eruption sequence of the MAXILLARY permanent teeth?",
     "why": "Maxillary canine erupts after the premolars; mandibular canine before them.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "6-1-2-4-5-3-7"
@@ -5237,17 +5276,18 @@ const sections = [
     },
     "options": [
      "6-1-2-3-5-4-7",
-     "6-1-2-3-4-5-7",
      "6-1-2-4-5-3-7",
+     "6-1-2-3-4-5-7",
      "1-6-2-4-3-5-7"
     ],
-    "correct": 2
+    "correct": 1
    },
    {
     "id": "q171",
     "text": "What is the usual eruption sequence of the MANDIBULAR permanent teeth?",
     "why": "Mandibular canine erupts before the premolars.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "6-1-2-3-4-5-7"
@@ -5296,10 +5336,10 @@ const sections = [
     "options": [
      "Class I or II about equally",
      "Class III in most cases",
-     "Class II in essentially all cases",
-     "Class I in most cases"
+     "Class I in most cases",
+     "Class II in essentially all cases"
     ],
-    "correct": 2
+    "correct": 3
    },
    {
     "id": "q173",
@@ -5320,11 +5360,11 @@ const sections = [
     },
     "options": [
      "About 68% Class I and 19% Class III",
-     "About 100% Class I",
      "About 56% Class I and 44% Class II",
+     "About 100% Class I",
      "About 76% Class I and 23% Class II"
     ],
-    "correct": 2
+    "correct": 1
    },
    {
     "id": "q174",
@@ -5345,17 +5385,18 @@ const sections = [
     },
     "options": [
      "Class II (100%)",
+     "Class III (about 19%)",
      "Class II (about 44%)",
-     "End-on Class II (about 50%)",
-     "Class III (about 19%)"
+     "End-on Class II (about 50%)"
     ],
-    "correct": 3
+    "correct": 1
    },
    {
     "id": "q175",
     "text": "How large is the leeway space per side in each arch?",
     "why": "Leeway = (C+D+E) − (3+4+5); allows ~1.2 mm more mesial movement of the lower molars.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Mandible about 2.4 mm; maxilla about 1.2 mm",
@@ -5368,11 +5409,11 @@ const sections = [
     },
     "options": [
      "Maxilla about 2.4 mm; mandible about 1.2 mm",
-     "Both about 1.7 mm",
      "Mandible about 2.4 mm; maxilla about 1.2 mm",
+     "Both about 1.7 mm",
      "Mandible about 4.8 mm; maxilla about 2.4 mm"
     ],
-    "correct": 2
+    "correct": 1
    },
    {
     "id": "q176",
@@ -5387,18 +5428,19 @@ const sections = [
      "fuzzy": true
     },
     "options": [
-     "(C + D + E) − (3 + 4 + 5)",
      "(3 + 4 + 5) − (C + D + E)",
      "(D + E) − (4 + 5)",
-     "(A + B + C) − (1 + 2 + 3)"
+     "(A + B + C) − (1 + 2 + 3)",
+     "(C + D + E) − (3 + 4 + 5)"
     ],
-    "correct": 0
+    "correct": 3
    },
    {
     "id": "q177",
     "text": "From 7 to 20 years, the mandibular incisors move forward about 3 mm and the first molars about 5 mm. The result is:",
     "why": "5 − 3 = 2 mm, taken up by leeway space.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "About 2 mm shortening of arch length"
@@ -5417,18 +5459,19 @@ const sections = [
      ]
     },
     "options": [
-     "About 2 mm shortening of arch length",
      "About 2 mm increase in arch length",
      "About 8 mm shortening of arch length",
-     "No change in arch length"
+     "No change in arch length",
+     "About 2 mm shortening of arch length"
     ],
-    "correct": 0
+    "correct": 3
    },
    {
     "id": "q178",
     "text": "From 7 to 20 years, the lower incisor inclination relative to the mandibular plane (IMPA):",
     "why": "So proclining lower incisors goes against growth and relapses after braces.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Stays constant"
@@ -5474,11 +5517,11 @@ const sections = [
     },
     "options": [
      "About +1.3 mm",
-     "About 0 mm",
      "About +2.6 mm",
+     "About 0 mm",
      "About +2.4 mm"
     ],
-    "correct": 1
+    "correct": 2
    },
    {
     "id": "q180",
@@ -5498,12 +5541,12 @@ const sections = [
      ]
     },
     "options": [
+     "2.4–2.6 mm",
      "5–6 mm",
      "0 mm",
-     "0.9–1.3 mm",
-     "2.4–2.6 mm"
+     "0.9–1.3 mm"
     ],
-    "correct": 3
+    "correct": 0
    },
    {
     "id": "q181",
@@ -5518,12 +5561,12 @@ const sections = [
      "fuzzy": true
     },
     "options": [
+     "13 years, except boys' mandibular intercanine width at 8 years",
      "18 years for all widths",
      "13 years for maxillary widths and 8 years for all mandibular widths",
-     "13 years, except boys' mandibular intercanine width at 8 years",
      "8 years for all widths"
     ],
-    "correct": 2
+    "correct": 0
    },
    {
     "id": "q182",
@@ -5659,6 +5702,7 @@ const sections = [
     "text": "Compared with the contralateral tooth, eruption is considered delayed if it lags by more than:",
     "why": "It takes ~6 months from emergence to the occlusal plane; one side at the plane + other not emerged = delay.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "6 months"
@@ -5678,10 +5722,10 @@ const sections = [
     "options": [
      "2 months",
      "2 years",
-     "1 month",
-     "6 months"
+     "6 months",
+     "1 month"
     ],
-    "correct": 3
+    "correct": 2
    },
    {
     "id": "q187",
@@ -5713,6 +5757,7 @@ const sections = [
     "text": "Most teeth emerge into the mouth between which dental maturation stages?",
     "why": "Canines and premolars emerge just before or just after stage G.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Stages F and G"
@@ -5730,11 +5775,11 @@ const sections = [
     },
     "options": [
      "Stages D and E",
+     "Stages F and G",
      "Stages G and H",
-     "Stages C and D",
-     "Stages F and G"
+     "Stages C and D"
     ],
-    "correct": 3
+    "correct": 1
    },
    {
     "id": "q189",
@@ -5754,11 +5799,11 @@ const sections = [
     },
     "options": [
      "The apex is fully closed in G",
-     "Root formation begins in G",
      "Canal walls are parallel in G; F has a funnel-shaped open apex",
+     "Root formation begins in G",
      "Root length first exceeds crown height in G"
     ],
-    "correct": 2
+    "correct": 1
    },
    {
     "id": "q190",
@@ -5782,18 +5827,19 @@ const sections = [
      ]
     },
     "options": [
-     "An eruption mechanism (follicle) defect",
      "A supernumerary tooth or odontoma in the eruption path",
      "Lack of space in the arch with a normal eruption mechanism",
-     "An over-retained primary predecessor blocking the path"
+     "An over-retained primary predecessor blocking the path",
+     "An eruption mechanism (follicle) defect"
     ],
-    "correct": 0
+    "correct": 3
    },
    {
     "id": "q191",
     "text": "What happens if you apply orthodontic force to a tooth with primary failure of eruption?",
     "why": "The tooth won't move; the usual outcome is extraction.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "It becomes ankylosed"
@@ -5885,18 +5931,19 @@ const sections = [
      ]
     },
     "options": [
-     "Bone fills in over the successor and can delay its eruption",
      "The successor's root will stop forming",
      "The successor will erupt too fast and ectopically",
-     "The primary tooth's roots will fuse with the successor"
+     "The primary tooth's roots will fuse with the successor",
+     "Bone fills in over the successor and can delay its eruption"
     ],
-    "correct": 0
+    "correct": 3
    },
    {
     "id": "q195",
     "text": "Which three syndromes/conditions are classically associated with MULTIPLE supernumerary teeth? (Select all that apply)",
     "why": "\"CCG\". Boards like cleidocranial dysplasia. Ectodermal dysplasia causes missing teeth.",
     "u": true,
+    "h": true,
     "options": [
      "Cleft lip and palate",
      "Gardner syndrome",
@@ -5949,11 +5996,11 @@ const sections = [
     },
     "options": [
      "Apically positioned flap",
-     "Soft tissue excision",
      "Extraction of the tooth",
+     "Soft tissue excision",
      "Orthodontic traction without surgery"
     ],
-    "correct": 1
+    "correct": 2
    },
    {
     "id": "q197",
@@ -5972,12 +6019,12 @@ const sections = [
      ]
     },
     "options": [
-     "Apically positioned flap",
      "Extraction",
+     "Apically positioned flap",
      "Leave it and recheck in 2 years",
      "Simple soft tissue excision"
     ],
-    "correct": 0
+    "correct": 1
    },
    {
     "id": "q198",
@@ -6003,12 +6050,12 @@ const sections = [
      ]
     },
     "options": [
-     "It is mobile and tender to percussion",
      "Below the occlusal plane, with a solid percussion sound",
+     "It is mobile and tender to percussion",
      "It shows a widened PDL space on the radiograph",
      "Above the occlusal plane and sensitive to cold and heat"
     ],
-    "correct": 1
+    "correct": 0
    },
    {
     "id": "q199",
@@ -6030,10 +6077,10 @@ const sections = [
     "options": [
      "Luxated and splinted",
      "Built up with a crown and kept for life",
-     "Maintained until it exfoliates naturally",
-     "Extracted early to avoid a vertical bone defect"
+     "Extracted early to avoid a vertical bone defect",
+     "Maintained until it exfoliates naturally"
     ],
-    "correct": 3
+    "correct": 2
    },
    {
     "id": "q200",
@@ -6054,12 +6101,12 @@ const sections = [
      ]
     },
     "options": [
+     "Maintained until it interferes with eruption or causes drifting",
      "Luxated and splinted",
      "Extracted immediately to prevent a vertical defect",
-     "Built up to the occlusal plane and kept for life",
-     "Maintained until it interferes with eruption or causes drifting"
+     "Built up to the occlusal plane and kept for life"
     ],
-    "correct": 3
+    "correct": 0
    },
    {
     "id": "q201",
@@ -6078,12 +6125,12 @@ const sections = [
      ]
     },
     "options": [
-     "A mesially angulated, large permanent molar",
      "An ankylosed primary second molar",
      "A distally angulated, small permanent molar",
-     "A missing second premolar"
+     "A missing second premolar",
+     "A mesially angulated, large permanent molar"
     ],
-    "correct": 0
+    "correct": 3
    },
    {
     "id": "q202",
@@ -6106,18 +6153,19 @@ const sections = [
      ]
     },
     "options": [
-     "Immediately once it is seen on a radiograph",
      "Blockage persists 6 months or resorption increases",
+     "Immediately once it is seen on a radiograph",
      "Only after the primary second molar has exfoliated on its own",
      "Only if the patient reports pain"
     ],
-    "correct": 1
+    "correct": 0
    },
    {
     "id": "q203",
     "text": "A permanent maxillary canine overlaps LESS than half of the lateral incisor root on the panoramic radiograph. The chance it will normalize is about:",
     "why": "<½ → 90% normalize. >½ → extract the primary canine.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "90%"
@@ -6131,12 +6179,12 @@ const sections = [
      ]
     },
     "options": [
+     "90%",
      "10%",
      "60%",
-     "40%",
-     "90%"
+     "40%"
     ],
-    "correct": 3
+    "correct": 0
    },
    {
     "id": "q204",
@@ -6162,11 +6210,11 @@ const sections = [
     },
     "options": [
      "Observation until age 14",
-     "Early extraction of the primary canine",
      "Immediate surgical exposure and bonding",
+     "Early extraction of the primary canine",
      "Extraction of the permanent lateral incisor"
     ],
-    "correct": 1
+    "correct": 2
    },
    {
     "id": "q205",
@@ -6186,12 +6234,12 @@ const sections = [
      ]
     },
     "options": [
-     "Always correct it to the normal order",
      "Let the root positions decide",
+     "Always correct it to the normal order",
      "Never correct it",
      "Base it on which crown is more esthetic"
     ],
-    "correct": 1
+    "correct": 0
    },
    {
     "id": "q206",
@@ -6216,10 +6264,10 @@ const sections = [
     "options": [
      "1 mm",
      "6 mm",
-     "3 mm",
-     "0.5 mm"
+     "0.5 mm",
+     "3 mm"
     ],
-    "correct": 2
+    "correct": 3
    },
    {
     "id": "q207",
@@ -6235,12 +6283,12 @@ const sections = [
      "fuzzy": false
     },
     "options": [
-     "True",
      "False",
+     "True",
      "False; they emerge after stage H",
      "False; they emerge between C and D"
     ],
-    "correct": 0
+    "correct": 1
    },
    {
     "id": "q208",
@@ -6256,12 +6304,12 @@ const sections = [
      "fuzzy": false
     },
     "options": [
-     "True",
      "False; it erupts buccal to it",
      "False; it erupts distal to it",
+     "True",
      "False"
     ],
-    "correct": 0
+    "correct": 2
    },
    {
     "id": "q209",
@@ -6277,12 +6325,12 @@ const sections = [
      "fuzzy": false
     },
     "options": [
+     "True",
      "False",
      "False; it decreases about 10°",
-     "True",
      "False; it increases about 10°"
     ],
-    "correct": 2
+    "correct": 0
    },
    {
     "id": "q210",
@@ -6299,11 +6347,11 @@ const sections = [
     },
     "options": [
      "True with light continuous force",
-     "False",
      "True",
-     "True if traction starts before age 10"
+     "True if traction starts before age 10",
+     "False"
     ],
-    "correct": 1
+    "correct": 3
    }
   ]
  },
@@ -6315,6 +6363,7 @@ const sections = [
     "text": "What are the three strategies for treating skeletal problems? (Select all that apply)",
     "why": "Change the growth, hide it with tooth movement, or change the bones surgically.",
     "u": true,
+    "h": true,
     "options": [
      "Growth modification",
      "Camouflage",
@@ -6367,18 +6416,19 @@ const sections = [
      ]
     },
     "options": [
-     "Only after growth is complete (adults)",
      "Before the pubertal growth spurt",
+     "Only after growth is complete (adults)",
      "During the pubertal growth spurt",
      "In the primary dentition"
     ],
-    "correct": 0
+    "correct": 1
    },
    {
     "id": "q213",
     "text": "Why does growth modification work mainly on the maxilla rather than the mandible?",
     "why": "\"The mandible is a beast\": no sutures to work on.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "The maxilla has sutures; the mandible is a \"beast\""
@@ -6393,11 +6443,11 @@ const sections = [
     },
     "options": [
      "The maxilla grows more than the mandible during puberty",
-     "The maxilla has sutures; the mandible is a \"beast\"",
      "The mandible stops growing before the pubertal spurt",
+     "The maxilla has sutures; the mandible is a \"beast\"",
      "The maxilla forms by endochondral ossification"
     ],
-    "correct": 1
+    "correct": 2
    },
    {
     "id": "q214",
@@ -6418,12 +6468,12 @@ const sections = [
      ]
     },
     "options": [
-     "Restrict maxillary growth or enhance mandibular growth",
      "Restrict vertical development only",
      "Widen the maxillary arch",
-     "Encourage maxillary growth or restrict mandibular growth"
+     "Encourage maxillary growth or restrict mandibular growth",
+     "Restrict maxillary growth or enhance mandibular growth"
     ],
-    "correct": 0
+    "correct": 3
    },
    {
     "id": "q215",
@@ -6446,11 +6496,11 @@ const sections = [
     },
     "options": [
      "Widen the maxilla",
-     "Encourage vertical development",
      "Restrict vertical development",
+     "Encourage vertical development",
      "Encourage maxillary forward growth"
     ],
-    "correct": 2
+    "correct": 1
    },
    {
     "id": "q216",
@@ -6511,12 +6561,12 @@ const sections = [
      ]
     },
     "options": [
-     "Same growth rates and spurts; discrepancy present before the spurt",
      "Lack a pubertal growth spurt",
+     "Same growth rates and spurts; discrepancy present before the spurt",
      "Grow faster in the maxilla during the pubertal spurt",
      "Have a delayed growth spurt that steadily worsens the jaw discrepancy"
     ],
-    "correct": 0
+    "correct": 1
    },
    {
     "id": "q218",
@@ -6549,6 +6599,7 @@ const sections = [
     "text": "According to Johnston, do functional appliances grow the mandible?",
     "why": "They speed growth up during treatment; controls catch up later.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "No: there is no evidence of a net gain"
@@ -6565,12 +6616,12 @@ const sections = [
      ]
     },
     "options": [
-     "Only in patients past the pubertal peak",
      "No: there is no evidence of a net gain",
+     "Only in patients past the pubertal peak",
      "Yes: they double condylar growth",
      "Yes: about 4 mm per year beyond normal growth"
     ],
-    "correct": 1
+    "correct": 0
    },
    {
     "id": "q220",
@@ -6595,10 +6646,10 @@ const sections = [
     "options": [
      "8 mm per 6 months (16 mm/year)",
      "0.5 mm per 6 months (1 mm/year)",
-     "5 mm per 6 months (10 mm/year)",
-     "2 mm per 6 months (4 mm/year)"
+     "2 mm per 6 months (4 mm/year)",
+     "5 mm per 6 months (10 mm/year)"
     ],
-    "correct": 3
+    "correct": 2
    },
    {
     "id": "q221",
@@ -6620,11 +6671,11 @@ const sections = [
     },
     "options": [
      "The condyle forms by intramembranous ossification only",
-     "Condylar cartilage is not an epiphyseal growth plate",
      "The condyle has no cartilage left after birth",
-     "The condyle stops growing completely at about age 6"
+     "The condyle stops growing completely at about age 6",
+     "Condylar cartilage is not an epiphyseal growth plate"
     ],
-    "correct": 1
+    "correct": 3
    },
    {
     "id": "q222",
@@ -6694,10 +6745,10 @@ const sections = [
     "options": [
      "Hyrax, quad helix, W arch, Schwarz",
      "Fränkel II, Fränkel III, lip bumper, buccal shields",
-     "Activator, Bionator, Twin Block, Herbst, MARA",
-     "Headgear, facemask, chin cup, reverse-pull headgear"
+     "Headgear, facemask, chin cup, reverse-pull headgear",
+     "Activator, Bionator, Twin Block, Herbst, MARA"
     ],
-    "correct": 2
+    "correct": 3
    },
    {
     "id": "q224",
@@ -6717,11 +6768,11 @@ const sections = [
     },
     "options": [
      "Herbst",
-     "Activator",
      "Twin Block",
-     "Bionator"
+     "Bionator",
+     "Activator"
     ],
-    "correct": 1
+    "correct": 3
    },
    {
     "id": "q225",
@@ -6741,12 +6792,12 @@ const sections = [
      ]
     },
     "options": [
-     "Less bulky: the palatal acrylic was removed",
      "It is fixed instead of removable",
      "It is two pieces instead of one",
+     "Less bulky: the palatal acrylic was removed",
      "It uses an expansion screw to advance the mandible"
     ],
-    "correct": 0
+    "correct": 2
    },
    {
     "id": "q226",
@@ -6767,17 +6818,18 @@ const sections = [
     },
     "options": [
      "Bionator",
+     "Twin Block",
      "Fränkel",
-     "Activator",
-     "Twin Block"
+     "Activator"
     ],
-    "correct": 3
+    "correct": 1
    },
    {
     "id": "q227",
     "text": "The Twin Block is built with about how much opening and what ramp slope?",
     "why": "Normal hinge opening is only ~3–4 mm, so the 6 mm forces forward posture.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "About 6 mm opening with a 70° slope"
@@ -6795,11 +6847,11 @@ const sections = [
     },
     "options": [
      "About 6 mm opening with a 20° slope",
-     "About 6 mm opening with a 70° slope",
      "About 10 mm opening with a 90° slope",
+     "About 6 mm opening with a 70° slope",
      "About 3 mm opening with a 30° slope"
     ],
-    "correct": 1
+    "correct": 2
    },
    {
     "id": "q228",
@@ -6960,12 +7012,12 @@ const sections = [
      ]
     },
     "options": [
+     "Tissue-borne",
      "Skeletally anchored",
      "Passive tooth-borne",
-     "Tissue-borne",
      "Active tooth-borne"
     ],
-    "correct": 2
+    "correct": 0
    },
    {
     "id": "q234",
@@ -6984,18 +7036,19 @@ const sections = [
      ]
     },
     "options": [
-     "Hold the cheeks away, allowing expansion and bone deposition",
      "Push the posterior teeth lingually to correct a buccal crossbite",
+     "Hold the cheeks away, allowing expansion and bone deposition",
      "Intrude the maxillary molars to close an anterior open bite",
      "Anchor the appliance to the mandibular molars with clasps"
     ],
-    "correct": 0
+    "correct": 1
    },
    {
     "id": "q235",
     "text": "Which appliance is still the best for restricting maxillary growth?",
     "why": "Class II correction occurs as the mandible keeps growing while the maxilla is held.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Headgear"
@@ -7012,16 +7065,17 @@ const sections = [
     "options": [
      "Twin Block",
      "Chin cup",
-     "Headgear",
-     "Herbst"
+     "Herbst",
+     "Headgear"
     ],
-    "correct": 2
+    "correct": 3
    },
    {
     "id": "q236",
     "text": "Which direction of force does a HIGH-PULL headgear place on the maxilla and molars?",
     "why": "Cervical pull = inferior and distal (extrudes molars).",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Superior and distal"
@@ -7046,11 +7100,11 @@ const sections = [
     },
     "options": [
      "Straight distal only",
-     "Inferior and distal",
      "Superior and distal",
+     "Inferior and distal",
      "Superior and mesial"
     ],
-    "correct": 2
+    "correct": 1
    },
    {
     "id": "q237",
@@ -7118,6 +7172,7 @@ const sections = [
     "text": "What is the recommended headgear force?",
     "why": "About 1 kg total for both sides.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "12–16 oz (350–450 g) per side"
@@ -7135,11 +7190,11 @@ const sections = [
     },
     "options": [
      "6–8 oz (150–200 g) total",
-     "12–16 oz (350–450 g) per side",
      "30–40 oz (1–1.2 kg) per side",
+     "12–16 oz (350–450 g) per side",
      "2–4 oz (50–100 g) per side"
     ],
-    "correct": 1
+    "correct": 2
    },
    {
     "id": "q240",
@@ -7161,12 +7216,12 @@ const sections = [
      ]
     },
     "options": [
+     "10–14 hours",
      "Only during sleep, about 6 hours",
      "20–24 hours",
-     "10–14 hours",
      "2–4 hours"
     ],
-    "correct": 2
+    "correct": 0
    },
    {
     "id": "q241",
@@ -7188,12 +7243,12 @@ const sections = [
      ]
     },
     "options": [
+     "Patient cooperation",
      "The type of facebow",
      "The amount of force used",
-     "Patient cooperation",
      "The patient's skeletal age"
     ],
-    "correct": 2
+    "correct": 0
    },
    {
     "id": "q242",
@@ -7227,6 +7282,7 @@ const sections = [
     "text": "Current evidence on the chin cup shows that it:",
     "why": "No evidence that a chin cup restricts the mandible.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Does not restrict mandibular growth"
@@ -7242,18 +7298,19 @@ const sections = [
      ]
     },
     "options": [
-     "Does not restrict mandibular growth",
      "Works only in adults",
      "Advances the maxilla 2–4 mm",
-     "Reliably restricts mandibular growth by 3–4 mm"
+     "Reliably restricts mandibular growth by 3–4 mm",
+     "Does not restrict mandibular growth"
     ],
-    "correct": 0
+    "correct": 3
    },
    {
     "id": "q244",
     "text": "The protraction facemask (reverse-pull headgear) is most appropriate for:",
     "why": "Using it for mandibular excess gives bimaxillary protrusion.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Mild–moderate Class III from maxillary deficiency"
@@ -7274,16 +7331,17 @@ const sections = [
     "options": [
      "Mild Class II with maxillary skeletal excess",
      "Severe (over 6 mm) Class III from mandibular excess",
-     "Adults with Class III after growth is complete",
-     "Mild–moderate Class III from maxillary deficiency"
+     "Mild–moderate Class III from maxillary deficiency",
+     "Adults with Class III after growth is complete"
     ],
-    "correct": 3
+    "correct": 2
    },
    {
     "id": "q245",
     "text": "When should facemask treatment ideally begin?",
     "why": "Slides: start before 8; chances decline after 8 and are poor after 10–11.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Early, around age 8 or before; success drops after 10–11"
@@ -7299,11 +7357,11 @@ const sections = [
     },
     "options": [
      "After the pubertal growth spurt, around 14",
-     "After age 12, when cooperation improves",
      "Early, around age 8 or before; success drops after 10–11",
+     "After age 12, when cooperation improves",
      "Once all permanent teeth have erupted"
     ],
-    "correct": 2
+    "correct": 1
    },
    {
     "id": "q246",
@@ -7327,11 +7385,11 @@ const sections = [
     },
     "options": [
      "0.5 mm over 2 years",
-     "5–6 mm over 6 months",
      "2–4 mm over 8–12 months",
+     "5–6 mm over 6 months",
      "8–10 mm over 3 months"
     ],
-    "correct": 2
+    "correct": 1
    },
    {
     "id": "q247",
@@ -7351,12 +7409,12 @@ const sections = [
      ]
     },
     "options": [
-     "More anchorage, more skeletal effect",
      "To allow faster palatal expansion",
      "To reduce chair time at each adjustment",
-     "To lower the risk of white-spot lesions"
+     "To lower the risk of white-spot lesions",
+     "More anchorage, more skeletal effect"
     ],
-    "correct": 0
+    "correct": 3
    },
    {
     "id": "q248",
@@ -7412,18 +7470,19 @@ const sections = [
      ]
     },
     "options": [
-     "Maxillary advancement",
      "Mandibular advancement",
+     "Maxillary advancement",
      "Maxillary downshift",
      "Mandibular setback"
     ],
-    "correct": 1
+    "correct": 0
    },
    {
     "id": "q250",
     "text": "What is the FIRST step when reading a hand-wrist radiograph?",
     "why": "Emphasized after the midterm: the image there had no sesamoid.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Look for the sesamoid bone"
@@ -7437,12 +7496,12 @@ const sections = [
      ]
     },
     "options": [
+     "Look for the sesamoid bone",
      "Measure the radius epiphysis width",
      "Count the carpal bones",
-     "Assess the distal phalanx of the thumb for capping",
-     "Look for the sesamoid bone"
+     "Assess the distal phalanx of the thumb for capping"
     ],
-    "correct": 3
+    "correct": 0
    },
    {
     "id": "q251",
@@ -7458,12 +7517,12 @@ const sections = [
      "fuzzy": false
     },
     "options": [
+     "False",
      "True",
      "True only with a removable activator",
-     "False",
      "True only before age 8"
     ],
-    "correct": 2
+    "correct": 0
    },
    {
     "id": "q252",
@@ -7479,12 +7538,12 @@ const sections = [
      "fuzzy": false
     },
     "options": [
-     "False",
      "True",
      "True if worn 24 hours a day",
-     "True only in females"
+     "True only in females",
+     "False"
     ],
-    "correct": 0
+    "correct": 3
    },
    {
     "id": "q253",
@@ -7517,6 +7576,7 @@ const sections = [
     "text": "Which features indicate a SKELETAL rather than dental open bite? (Select all that apply)",
     "why": "Dental open bite: only anterior to the canines, parallel gingival lines, one occlusal plane.",
     "u": true,
+    "h": true,
     "options": [
      "Two occlusal planes",
      "Gingival lines diverge anteriorly",
@@ -7608,12 +7668,12 @@ const sections = [
      ]
     },
     "options": [
-     "Arch length",
      "Overjet",
+     "Arch length",
      "Overbite",
      "Tooth size"
     ],
-    "correct": 1
+    "correct": 0
    },
    {
     "id": "q257",
@@ -7644,6 +7704,7 @@ const sections = [
     "text": "A Brodie bite is a:",
     "why": "Maxillary palatal cusps sit buccal to the mandibular teeth.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Buccal crossbite: maxillary teeth fully buccal"
@@ -7661,12 +7722,12 @@ const sections = [
      ]
     },
     "options": [
-     "Buccal crossbite: maxillary teeth fully buccal",
      "Lingual crossbite of all the posterior teeth on one side",
+     "Buccal crossbite: maxillary teeth fully buccal",
      "Edge-to-edge bite of the premolars on both sides",
      "Anterior crossbite of a single maxillary incisor"
     ],
-    "correct": 0
+    "correct": 1
    },
    {
     "id": "q259",
@@ -7701,6 +7762,7 @@ const sections = [
     "text": "Which force level is used for dental versus skeletal posterior crossbites?",
     "why": "Skeletal: open the mid-palatal suture. Dental: tip the teeth.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Light force for dental; heavy force for skeletal",
@@ -7711,12 +7773,12 @@ const sections = [
      "fuzzy": true
     },
     "options": [
-     "Light force for dental; heavy force for skeletal",
      "Heavy force for dental; light force for skeletal",
+     "Light force for dental; heavy force for skeletal",
      "Light force for both",
      "Heavy force for both"
     ],
-    "correct": 0
+    "correct": 1
    },
    {
     "id": "q261",
@@ -7741,16 +7803,17 @@ const sections = [
     "options": [
      "The mid-palatal suture is already fused",
      "Primary teeth have no PDL",
-     "They cause ankylosis of the primary molars",
-     "They can damage the developing permanent tooth germs"
+     "They can damage the developing permanent tooth germs",
+     "They cause ankylosis of the primary molars"
     ],
-    "correct": 3
+    "correct": 2
    },
    {
     "id": "q262",
     "text": "What are the three basic approaches to posterior crossbite? (Select all that apply)",
     "why": "Remove the shift early so asymmetric growth doesn't set in.",
     "u": true,
+    "h": true,
     "options": [
      "Repositioning individual teeth",
      "Equilibration to eliminate a mandibular shift",
@@ -7802,12 +7865,12 @@ const sections = [
      ]
     },
     "options": [
-     "A persistent shift can lead to asymmetric mandibular growth",
      "The shift causes the primary teeth to become ankylosed",
      "The shift prevents the permanent molars from erupting",
+     "A persistent shift can lead to asymmetric mandibular growth",
      "The shift causes the mid-palatal suture to fuse early"
     ],
-    "correct": 0
+    "correct": 2
    },
    {
     "id": "q264",
@@ -7831,12 +7894,12 @@ const sections = [
      ]
     },
     "options": [
+     ".036 stainless steel; buccal tipping of posterior teeth",
      ".018 NiTi; bodily expansion of the mid-palatal suture",
      ".016 TMA; intrusion of the posterior teeth",
-     ".036 stainless steel; intrusion of the incisors",
-     ".036 stainless steel; buccal tipping of posterior teeth"
+     ".036 stainless steel; intrusion of the incisors"
     ],
-    "correct": 3
+    "correct": 0
    },
    {
     "id": "q265",
@@ -7856,17 +7919,18 @@ const sections = [
     },
     "options": [
      "Hyrax",
+     "Schwarz",
      "Quad helix",
-     "W arch",
-     "Schwarz"
+     "W arch"
     ],
-    "correct": 3
+    "correct": 1
    },
    {
     "id": "q266",
     "text": "The most common cause of a NON-skeletal anterior crossbite is:",
     "why": "Maxillary deficiency and mandibular excess are skeletal causes.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Lack of space for the permanent incisors"
@@ -7884,10 +7948,10 @@ const sections = [
     "options": [
      "Maxillary skeletal deficiency",
      "Excessive mandibular growth",
-     "Lack of space for the permanent incisors",
-     "Thumb sucking"
+     "Thumb sucking",
+     "Lack of space for the permanent incisors"
     ],
-    "correct": 2
+    "correct": 3
    },
    {
     "id": "q267",
@@ -7908,11 +7972,11 @@ const sections = [
     },
     "options": [
      "Removable inclined plane",
-     "Fixed appliances (braces)",
      "Removable appliance with springs",
-     "Tongue blade"
+     "Tongue blade",
+     "Fixed appliances (braces)"
     ],
-    "correct": 1
+    "correct": 3
    },
    {
     "id": "q268",
@@ -7937,16 +8001,17 @@ const sections = [
     "options": [
      "Less than 0.5%",
      "About 50%",
-     "About 4%",
-     "About 25%"
+     "About 25%",
+     "About 4%"
     ],
-    "correct": 2
+    "correct": 3
    },
    {
     "id": "q269",
     "text": "What is the relationship between tongue thrust and anterior open bite?",
     "why": "Try swallowing with teeth apart: you need the tongue to seal, or you choke.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Tongue thrust compensates for the open bite; it doesn't cause it"
@@ -7962,12 +8027,12 @@ const sections = [
      ]
     },
     "options": [
-     "Tongue thrust compensates for the open bite; it doesn't cause it",
      "Tongue thrust and open bite are unrelated",
+     "Tongue thrust compensates for the open bite; it doesn't cause it",
      "Tongue thrust causes posterior, not anterior, open bites",
      "Tongue thrust is the main cause of anterior open bite"
     ],
-    "correct": 0
+    "correct": 1
    },
    {
     "id": "q270",
@@ -8017,6 +8082,7 @@ const sections = [
     "text": "If a sucking habit stops BEFORE the permanent incisors erupt:",
     "why": "That's why kids should have an orthodontic exam by age 7.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Most changes resolve on their own"
@@ -8033,12 +8099,12 @@ const sections = [
      ]
     },
     "options": [
-     "Most changes resolve on their own",
      "The open bite becomes skeletal",
      "An appliance is always needed to close the open bite",
+     "Most changes resolve on their own",
      "The incisors will erupt ectopically"
     ],
-    "correct": 0
+    "correct": 2
    },
    {
     "id": "q272",
@@ -8070,6 +8136,7 @@ const sections = [
     "text": "For a thumb habit, removable habit appliances are:",
     "why": "Use a cemented reminder appliance (crib).",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Contraindicated"
@@ -8085,11 +8152,11 @@ const sections = [
     },
     "options": [
      "Used only at night",
-     "Preferred over cemented appliances",
      "Contraindicated",
+     "Preferred over cemented appliances",
      "The first choice"
     ],
-    "correct": 2
+    "correct": 1
    },
    {
     "id": "q274",
@@ -8138,12 +8205,12 @@ const sections = [
      ]
     },
     "options": [
-     "It is positive, not negative, reinforcement",
      "Cribs are removable for cleaning",
      "Spurs cost more to make in the lab",
-     "Spurs cannot be cemented to bands"
+     "Spurs cannot be cemented to bands",
+     "It is positive, not negative, reinforcement"
     ],
-    "correct": 0
+    "correct": 3
    },
    {
     "id": "q276",
@@ -8224,11 +8291,11 @@ const sections = [
     },
     "options": [
      "Built up to the occlusal plane",
-     "Removed",
      "Splinted to the adjacent teeth",
+     "Removed",
      "Kept until it exfoliates"
     ],
-    "correct": 1
+    "correct": 2
    },
    {
     "id": "q279",
@@ -8252,16 +8319,17 @@ const sections = [
     "options": [
      "Requires bodily movement with fixed appliances right away",
      "Strongly suggests a midline supernumerary tooth",
-     "Not an indication for treatment; tip together if needed",
-     "Always needs a frenectomy before any other treatment"
+     "Always needs a frenectomy before any other treatment",
+     "Not an indication for treatment; tip together if needed"
     ],
-    "correct": 2
+    "correct": 3
    },
    {
     "id": "q280",
     "text": "A maxillary midline diastema GREATER than 2 mm should make you suspect:",
     "why": "Also missing laterals, thumb sucking, low labial frenum.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "A midline supernumerary or bony defect"
@@ -8279,11 +8347,11 @@ const sections = [
     },
     "options": [
      "A posterior crossbite",
+     "A midline supernumerary or bony defect",
      "Ankylosis of the central incisors",
-     "Normal ugly duckling stage",
-     "A midline supernumerary or bony defect"
+     "Normal ugly duckling stage"
     ],
-    "correct": 3
+    "correct": 1
    },
    {
     "id": "q281",
@@ -8304,18 +8372,19 @@ const sections = [
      ]
     },
     "options": [
-     "Frenectomy alone, then observation",
      "Bodily repositioning with fixed appliances, then fixed retention",
+     "Frenectomy alone, then observation",
      "Tipping the incisors with a removable appliance",
      "Composite bonding before closure"
     ],
-    "correct": 1
+    "correct": 0
    },
    {
     "id": "q282",
     "text": "If a frenectomy is needed for a diastema, it should be done:",
     "why": "Closing first lets the scar tissue help retention.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "After the space has been closed"
@@ -8361,10 +8430,10 @@ const sections = [
     "options": [
      "The overbite is deep and the incisors are crowded",
      "The patient is younger than about 6 years old",
-     "There is an underlying skeletal Class III pattern",
-     "The incisors are spaced and at risk of trauma"
+     "The incisors are spaced and at risk of trauma",
+     "There is an underlying skeletal Class III pattern"
     ],
-    "correct": 3
+    "correct": 2
    },
    {
     "id": "q284",
@@ -8386,12 +8455,12 @@ const sections = [
      ]
     },
     "options": [
+     "Keep the primary molar; it can last 30–60 years",
      "Extract it at age 8 to allow drift",
      "Build it up and replace it at age 18",
-     "Keep the primary molar; it can last 30–60 years",
      "Extract it immediately and place an implant"
     ],
-    "correct": 2
+    "correct": 0
    },
    {
     "id": "q285",
@@ -8411,12 +8480,12 @@ const sections = [
      ]
     },
     "options": [
-     "Reduce its mesiodistal width",
      "Reduce its buccolingual width to match the premolar",
      "Build up its occlusal surface to the occlusal plane",
+     "Reduce its mesiodistal width",
      "Remove its distal root and keep the mesial half"
     ],
-    "correct": 0
+    "correct": 2
    },
    {
     "id": "q286",
@@ -8437,12 +8506,12 @@ const sections = [
      ]
     },
     "options": [
-     "It creates alveolar ridge width that is less likely to resorb",
      "It prevents the canine from becoming ankylosed",
      "It shortens treatment time",
-     "It moves the midline to the missing side"
+     "It moves the midline to the missing side",
+     "It creates alveolar ridge width that is less likely to resorb"
     ],
-    "correct": 0
+    "correct": 3
    },
    {
     "id": "q287",
@@ -8467,11 +8536,11 @@ const sections = [
     },
     "options": [
      "Up to 6 mm",
-     "Up to 2 mm",
      "None: any crowding needs treatment",
+     "Up to 2 mm",
      "Up to 10 mm"
     ],
-    "correct": 1
+    "correct": 2
    },
    {
     "id": "q288",
@@ -8494,12 +8563,12 @@ const sections = [
      ]
     },
     "options": [
-     "4–6 mm",
      "More than 10 mm",
+     "4–6 mm",
      "7–10 mm",
      "1–3 mm"
     ],
-    "correct": 0
+    "correct": 1
    },
    {
     "id": "q289",
@@ -8519,18 +8588,19 @@ const sections = [
      ]
     },
     "options": [
+     "7–10 mm or more",
      "1–3 mm",
      "4–6 mm",
-     "2 mm or less",
-     "7–10 mm or more"
+     "2 mm or less"
     ],
-    "correct": 3
+    "correct": 0
    },
    {
     "id": "q290",
     "text": "Serial extraction is indicated for severe crowding when the patient has:",
     "why": "Selective extraction of primary then permanent teeth to relieve crowding early.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Minimal overbite, normal overjet, symmetric arches and Class I molars"
@@ -8552,11 +8622,11 @@ const sections = [
     },
     "options": [
      "Open bite, Class III molars and a posterior crossbite",
+     "Minimal overbite, normal overjet, symmetric arches and Class I molars",
      "Deep overbite, large overjet, asymmetric arches and Class II molars",
-     "Generalized spacing and missing lateral incisors",
-     "Minimal overbite, normal overjet, symmetric arches and Class I molars"
+     "Generalized spacing and missing lateral incisors"
     ],
-    "correct": 3
+    "correct": 1
    },
    {
     "id": "q291",
@@ -8593,12 +8663,12 @@ const sections = [
      "fuzzy": false
     },
     "options": [
-     "False",
      "True for children under 5",
      "True if worn only at night",
+     "False",
      "True"
     ],
-    "correct": 0
+    "correct": 2
    },
    {
     "id": "q293",
@@ -8636,11 +8706,11 @@ const sections = [
     },
     "options": [
      "True when the diastema is over 4 mm",
-     "False",
      "True",
+     "False",
      "True in adults only"
     ],
-    "correct": 1
+    "correct": 2
    },
    {
     "id": "q295",
@@ -8663,10 +8733,10 @@ const sections = [
     "options": [
      "Finger sucking habit",
      "Normal transition from primary to permanent teeth",
-     "Lip sucking",
-     "Excessive wear of the anterior teeth"
+     "Excessive wear of the anterior teeth",
+     "Lip sucking"
     ],
-    "correct": 3
+    "correct": 2
    }
   ]
  },
@@ -8678,6 +8748,7 @@ const sections = [
     "text": "What are the four parts of the case analysis structure, in order?",
     "why": "Know the norms to find problems, set goals, pick solutions, then sequence them.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Problems → Goals → Solutions → Sequences"
@@ -8703,17 +8774,18 @@ const sections = [
     },
     "options": [
      "Goals → Problems → Solutions → Sequences",
-     "Problems → Goals → Sequences → Solutions",
      "Problems → Goals → Solutions → Sequences",
+     "Problems → Goals → Sequences → Solutions",
      "Problems → Solutions → Goals → Sequences"
     ],
-    "correct": 2
+    "correct": 1
    },
    {
     "id": "q297",
     "text": "How do you identify problems in case analysis?",
     "why": "Problems = deviations from the norm (e.g., a third eye).",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Know the norms and identify the deviations from them"
@@ -8730,12 +8802,12 @@ const sections = [
      ]
     },
     "options": [
+     "Know the norms and identify the deviations from them",
      "Compare with the sibling's treatment",
      "Start with the patient's preferred treatment",
-     "List the appliances needed",
-     "Know the norms and identify the deviations from them"
+     "List the appliances needed"
     ],
-    "correct": 3
+    "correct": 0
    },
    {
     "id": "q298",
@@ -8755,12 +8827,12 @@ const sections = [
      ]
     },
     "options": [
-     "Doing the right things",
      "Doing what the patient asks",
+     "Doing the right things",
      "Doing things as fast as possible",
      "Doing things with the least resources"
     ],
-    "correct": 0
+    "correct": 1
    },
    {
     "id": "q299",
@@ -8780,18 +8852,19 @@ const sections = [
      ]
     },
     "options": [
+     "Doing things with the least resources",
      "Doing the most treatment possible",
      "Doing the right things",
-     "Doing things with the least resources",
      "Choosing the ideal goal"
     ],
-    "correct": 2
+    "correct": 0
    },
    {
     "id": "q300",
     "text": "What is the current ideal treatment goal paradigm in orthodontics?",
     "why": "Skeletal and dental changes serve the soft tissue (e.g., lip support).",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "The soft tissue paradigm"
@@ -8831,12 +8904,12 @@ const sections = [
      ]
     },
     "options": [
-     "At least two; one can be no treatment",
      "Exactly one plan, chosen by the orthodontist alone",
      "Only the least expensive plan the patient can afford",
+     "At least two; one can be no treatment",
      "Only the ideal plan, so the patient isn't confused"
     ],
-    "correct": 0
+    "correct": 2
    },
    {
     "id": "q302",
@@ -8869,6 +8942,7 @@ const sections = [
     "text": "Class II elastics in a long-face patient illustrate which principle?",
     "why": "Elastics correct the Class II but worsen the vertical.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Contradictory solutions: elastics extrude molars, lengthening the face"
@@ -8884,12 +8958,12 @@ const sections = [
      ]
     },
     "options": [
-     "Solutions are always compensatory, so the elastics also improve the vertical",
      "Contradictory solutions: elastics extrude molars, lengthening the face",
+     "Solutions are always compensatory, so the elastics also improve the vertical",
      "Growth modification is impossible, so elastics are the only option",
      "Sequence doesn't affect efficiency, so elastics can start at any time"
     ],
-    "correct": 1
+    "correct": 0
    },
    {
     "id": "q304",
@@ -8909,12 +8983,12 @@ const sections = [
      ]
     },
     "options": [
-     "Some steps must follow a set sequence",
      "Adding appliances always shortens total treatment time",
      "Efficacy always matters more than efficiency in planning",
-     "Every comprehensive treatment takes exactly 2 years"
+     "Every comprehensive treatment takes exactly 2 years",
+     "Some steps must follow a set sequence"
     ],
-    "correct": 0
+    "correct": 3
    },
    {
     "id": "q305",
@@ -8988,6 +9062,7 @@ const sections = [
     "text": "The typical age of the adolescent growth spurt is:",
     "why": "Girls mature about 2 years earlier.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Boys 12–14, girls 10–12",
@@ -8997,12 +9072,12 @@ const sections = [
      "fuzzy": false
     },
     "options": [
+     "Boys 12–14, girls 10–12",
      "Boys and girls 8–10",
      "Boys 10–12, girls 12–14",
-     "Boys 15–17, girls 13–15",
-     "Boys 12–14, girls 10–12"
+     "Boys 15–17, girls 13–15"
     ],
-    "correct": 3
+    "correct": 0
    },
    {
     "id": "q308",
@@ -9072,10 +9147,10 @@ const sections = [
     "options": [
      "Has no real effect on tooth movement or treatment planning",
      "Makes orthognathic surgery the best option at that time",
-     "Slows tooth movement and rules out any growth modification",
-     "Speeds tooth movement"
+     "Speeds tooth movement",
+     "Slows tooth movement and rules out any growth modification"
     ],
-    "correct": 3
+    "correct": 2
    },
    {
     "id": "q310",
@@ -9160,16 +9235,17 @@ const sections = [
     "options": [
      "The distal surface of the mandibular first molar",
      "The mesiobuccal cusp tip of the mandibular first molar",
-     "The mesial surface of the mesiobuccal cusp of the mandibular second molar",
-     "The buccal groove of the mandibular first molar"
+     "The buccal groove of the mandibular first molar",
+     "The mesial surface of the mesiobuccal cusp of the mandibular second molar"
     ],
-    "correct": 2
+    "correct": 3
    },
    {
     "id": "q313",
     "text": "Which are Andrews' six keys to normal occlusion? (Select all that apply)",
     "why": "Six keys: molar relationship, angulation, inclination, no rotations, no spaces, flat plane.",
     "u": true,
+    "h": true,
     "options": [
      "No spaces",
      "Crown angulation",
@@ -9242,12 +9318,12 @@ const sections = [
      ]
     },
     "options": [
-     "0.1 mm",
      "1 mm",
+     "0.1 mm",
      "5 mm",
      "3 mm"
     ],
-    "correct": 1
+    "correct": 0
    },
    {
     "id": "q315",
@@ -9267,18 +9343,19 @@ const sections = [
      ]
     },
     "options": [
+     "Central grooves",
      "Marginal ridges",
      "Buccal cusps",
-     "Central grooves",
      "Lingual cusps"
     ],
-    "correct": 2
+    "correct": 0
    },
    {
     "id": "q316",
     "text": "What are the four stages of comprehensive orthodontic treatment, in order?",
     "why": "Align/level first, then fix molars and close space, finish details, and retain.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Alignment & leveling → molar correction & space closure → finishing → retention"
@@ -9308,10 +9385,10 @@ const sections = [
     "options": [
      "Alignment & leveling → finishing → molar correction & space closure → retention",
      "Alignment & leveling → molar correction & space closure → retention → finishing",
-     "Alignment & leveling → molar correction & space closure → finishing → retention",
-     "Molar correction & space closure → alignment & leveling → finishing → retention"
+     "Molar correction & space closure → alignment & leveling → finishing → retention",
+     "Alignment & leveling → molar correction & space closure → finishing → retention"
     ],
-    "correct": 2
+    "correct": 3
    },
    {
     "id": "q317",
@@ -9415,11 +9492,11 @@ const sections = [
     },
     "options": [
      "Level the curve of Spee and set arch width",
+     "Counteract relapse and growth changes",
      "Finish root movements and level marginal ridges",
-     "Close extraction spaces and parallel the roots",
-     "Counteract relapse and growth changes"
+     "Close extraction spaces and parallel the roots"
     ],
-    "correct": 3
+    "correct": 1
    },
    {
     "id": "q320",
@@ -9439,12 +9516,12 @@ const sections = [
      ]
     },
     "options": [
-     "Stage 3, finishing",
      "Stage 4, retention",
      "Stage 2, molar correction and space closure",
+     "Stage 3, finishing",
      "Stage 1, alignment and leveling"
     ],
-    "correct": 0
+    "correct": 2
    },
    {
     "id": "q321",
@@ -9466,10 +9543,10 @@ const sections = [
     "options": [
      "No spaces",
      "No rotations",
-     "Crown angulation",
-     "Coincident midlines"
+     "Coincident midlines",
+     "Crown angulation"
     ],
-    "correct": 3
+    "correct": 2
    }
   ]
  },
@@ -9481,6 +9558,7 @@ const sections = [
     "text": "You are given a case with a panoramic radiograph and models and asked why the overjet is large. What should you do first?",
     "why": "The midterm case had only 3 lower incisors; follow your system step by step.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Count the teeth"
@@ -9494,12 +9572,12 @@ const sections = [
      ]
     },
     "options": [
+     "Count the teeth",
      "Measure the curve of Spee",
      "Measure ANB",
-     "Check the molar relationship",
-     "Count the teeth"
+     "Check the molar relationship"
     ],
-    "correct": 3
+    "correct": 0
    },
    {
     "id": "q323",
@@ -9524,12 +9602,12 @@ const sections = [
      ]
     },
     "options": [
+     "Stop the habit; cemented crib if needed for ~6 months",
      "A removable habit appliance worn only at night",
      "Rapid maxillary expansion with heavy force to close the bite",
-     "Stop the habit; cemented crib if needed for ~6 months",
      "Orthognathic surgery once growth is complete"
     ],
-    "correct": 2
+    "correct": 0
    },
    {
     "id": "q324",
@@ -9553,17 +9631,18 @@ const sections = [
     },
     "options": [
      "Wait until the permanent canine erupts",
-     "Equilibrate the primary canine to eliminate the shift",
      "Place a rapid palatal expander with heavy force",
-     "Refer for orthognathic surgery"
+     "Refer for orthognathic surgery",
+     "Equilibrate the primary canine to eliminate the shift"
     ],
-    "correct": 1
+    "correct": 3
    },
    {
     "id": "q325",
     "text": "An 11-year-old has a crossbite of the whole right buccal segment from canine to first molar and a V-shaped maxillary arch. This is most likely:",
     "why": "Whole segment + narrow V-shaped maxilla = skeletal.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Skeletal; treat with heavy force to open the mid-palatal suture"
@@ -9606,12 +9685,12 @@ const sections = [
      ]
     },
     "options": [
-     "Maxillary skeletal deficiency",
      "Lack of space for the permanent incisors",
+     "Maxillary skeletal deficiency",
      "A thumb-sucking habit",
      "Mandibular prognathism"
     ],
-    "correct": 1
+    "correct": 0
    },
    {
     "id": "q327",
@@ -9646,6 +9725,7 @@ const sections = [
     "text": "A 12-year-old boy in the pubertal spurt has a Class II from a retrognathic mandible and a normal maxilla. Which appliance best addresses the problem location?",
     "why": "Treat the location: short mandible → functional appliance. Headgear targets the maxilla.",
     "u": true,
+    "h": true,
     "typed": {
      "aliases": [
       "Herbst appliance"
@@ -9667,12 +9747,12 @@ const sections = [
      ]
     },
     "options": [
-     "Herbst appliance",
      "Protraction facemask",
      "High-pull headgear",
+     "Herbst appliance",
      "Chin cup"
     ],
-    "correct": 0
+    "correct": 2
    },
    {
     "id": "q329",
@@ -9722,11 +9802,11 @@ const sections = [
     },
     "options": [
      "Facemask therapy",
-     "Functional appliance to restrain the mandible",
      "Orthodontics with orthognathic surgery",
+     "Functional appliance to restrain the mandible",
      "Chin cup"
     ],
-    "correct": 2
+    "correct": 1
    },
    {
     "id": "q331",
@@ -9746,12 +9826,12 @@ const sections = [
      ]
     },
     "options": [
+     "A delay of eruption; investigate the cause",
      "Normal variation; recheck in 2 years",
      "Ankylosis of the primary incisor; extract both",
-     "Primary failure of eruption; extract",
-     "A delay of eruption; investigate the cause"
+     "Primary failure of eruption; extract"
     ],
-    "correct": 3
+    "correct": 0
    },
    {
     "id": "q332",
@@ -9828,12 +9908,12 @@ const sections = [
      ]
     },
     "options": [
-     "A dished-in face as the nose keeps growing",
      "An ideal profile into adulthood",
      "Lip incompetence from protrusion",
+     "A dished-in face as the nose keeps growing",
      "A deeper mentolabial fold from lower lip eversion"
     ],
-    "correct": 0
+    "correct": 2
    },
    {
     "id": "q335",
@@ -9855,12 +9935,12 @@ const sections = [
      ]
     },
     "options": [
-     "Treatment-induced backward rotation (iatrogenic)",
      "The pubertal growth spurt showing up in SNB",
+     "Treatment-induced backward rotation (iatrogenic)",
      "Forward rotation of the mandible from growth",
      "Normal growth for a patient of this age"
     ],
-    "correct": 0
+    "correct": 1
    },
    {
     "id": "q336",
@@ -9887,11 +9967,11 @@ const sections = [
     },
     "options": [
      "Yes, the soft tissue profile will become concave as the jaw grows",
-     "Soft tissue profile (without nose) will stay about the same",
      "Yes, the soft tissue profile will straighten completely by puberty",
+     "Soft tissue profile (without nose) will stay about the same",
      "No, the soft tissue profile (without the nose) will become more convex"
     ],
-    "correct": 1
+    "correct": 2
    },
    {
     "id": "q337",
@@ -9921,11 +10001,11 @@ const sections = [
     },
     "options": [
      "The mid-palatal suture is fused, so the teeth cannot move",
+     "Buccal bone there resorbs; teeth may leave the bone",
      "The palatal bone there is a resorption area; teeth tip lingually",
-     "Expansion there shifts the molars into a Class III relationship",
-     "Buccal bone there resorbs; teeth may leave the bone"
+     "Expansion there shifts the molars into a Class III relationship"
     ],
-    "correct": 3
+    "correct": 1
    }
   ]
  }
@@ -9934,10 +10014,11 @@ const sections = [
 let mode = 'mc';
 try { if (localStorage.getItem('quizMode') === 'typed') mode = 'typed'; } catch (e) {}
 let version = 'condensed';
-try { if (localStorage.getItem('orthFinalVersion') === 'extended') version = 'extended'; } catch (e) {}
+try { const sv = localStorage.getItem('orthFinalVersion'); if (sv === 'extended' || sv === 'highyield') version = sv; } catch (e) {}
 function baseSections() {
-  return version === 'extended' ? sections
-    : sections.map((s, si) => ({ label: s.label, num: si + 1, questions: s.questions.filter(q => q.u) })).filter(s => s.questions.length);
+  if (version === 'extended') return sections;
+  const f = version === 'highyield' ? (q => q.h) : (q => q.u);
+  return sections.map((s, si) => ({ label: s.label, num: si + 1, questions: s.questions.filter(f) })).filter(s => s.questions.length);
 }
 let view = baseSections();
 let fullView = view;
