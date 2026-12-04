@@ -2242,9 +2242,9 @@ const sections = [
     "why": "Graft before the canine comes down; then wait ~6 months before moving teeth into it.",
     "typed": {
      "aliases": [
-      "The maxillary canine is about to erupt into the cleft site"
+      "The maxillary canine is about to erupt"
      ],
-     "show": "The maxillary canine is about to erupt into the cleft site",
+     "show": "The maxillary canine is about to erupt",
      "fuzzy": true,
      "keys": [
       [
@@ -2256,7 +2256,7 @@ const sections = [
     "options": [
      "The primary palate stops growing and ossifying at age 11",
      "The mid-palatal suture fuses completely at about age 11",
-     "The maxillary canine is about to erupt into the cleft site",
+     "The maxillary canine is about to erupt",
      "Speech development is complete by about age 11"
     ],
     "correct": 2
@@ -3087,9 +3087,9 @@ const sections = [
     "why": "Cartilage has an uncalcified matrix, so it can grow both interstitially and appositionally.",
     "typed": {
      "aliases": [
-      "Its matrix is calcified, so it can only grow on surfaces (appositionally)"
+      "Its matrix is calcified, so it adds bone only on surfaces"
      ],
-     "show": "Its matrix is calcified, so it can only grow on surfaces (appositionally)",
+     "show": "Its matrix is calcified, so it adds bone only on surfaces",
      "fuzzy": true,
      "keys": [
       [
@@ -3103,7 +3103,7 @@ const sections = [
     "options": [
      "It lacks osteoblasts inside the matrix",
      "It has no blood supply inside",
-     "Its matrix is calcified, so it can only grow on surfaces (appositionally)",
+     "Its matrix is calcified, so it adds bone only on surfaces",
      "It is surrounded by periosteum that blocks expansion"
     ],
     "correct": 2
@@ -4617,11 +4617,12 @@ const sections = [
      ],
      "not": [
       "forward",
-      "iii"
+      "iii",
+      "maxill"
      ]
     },
     "options": [
-     "Mandibular asymmetry",
+     "Backward relocation of the maxilla",
      "No rotation, only vertical growth",
      "Backward rotation of the mandible (toward Class II)",
      "Forward rotation of the mandible (toward Class III)"
@@ -4751,13 +4752,16 @@ const sections = [
        "iatrogen",
        "ortho"
       ]
+     ],
+     "not": [
+      "forward"
      ]
     },
     "options": [
      "It was caused by the treatment (iatrogenic)",
      "It reflects normal growth",
      "It reflects the pubertal growth spurt",
-     "It shows forward mandibular rotation"
+     "Treatment caused forward mandibular rotation"
     ],
     "correct": 0
    },
@@ -5998,7 +6002,7 @@ const sections = [
      "Apically positioned flap",
      "Extraction of the tooth",
      "Soft tissue excision",
-     "Orthodontic traction without surgery"
+     "Free soft tissue graft over the tooth"
     ],
     "correct": 2
    },
@@ -6209,7 +6213,7 @@ const sections = [
      ]
     },
     "options": [
-     "Observation until age 14",
+     "Extraction of the permanent canine",
      "Immediate surgical exposure and bonding",
      "Early extraction of the primary canine",
      "Extraction of the permanent lateral incisor"
@@ -6223,9 +6227,9 @@ const sections = [
     "u": true,
     "typed": {
      "aliases": [
-      "Let the root positions decide"
+      "Based on where the roots are positioned"
      ],
-     "show": "Let the root positions decide",
+     "show": "Based on where the roots are positioned",
      "fuzzy": true,
      "keys": [
       [
@@ -6234,7 +6238,7 @@ const sections = [
      ]
     },
     "options": [
-     "Let the root positions decide",
+     "Based on where the roots are positioned",
      "Always correct it to the normal order",
      "Never correct it",
      "Base it on which crown is more esthetic"
@@ -6431,9 +6435,9 @@ const sections = [
     "h": true,
     "typed": {
      "aliases": [
-      "The maxilla has sutures; the mandible is a \"beast\""
+      "The maxilla has sutures that can be influenced; the mandible doesn't"
      ],
-     "show": "The maxilla has sutures; the mandible is a \"beast\"",
+     "show": "The maxilla has sutures that can be influenced; the mandible doesn't",
      "fuzzy": true,
      "keys": [
       [
@@ -6444,7 +6448,7 @@ const sections = [
     "options": [
      "The maxilla grows more than the mandible during puberty",
      "The mandible stops growing before the pubertal spurt",
-     "The maxilla has sutures; the mandible is a \"beast\"",
+     "The maxilla has sutures that can be influenced; the mandible doesn't",
      "The maxilla forms by endochondral ossification"
     ],
     "correct": 2
@@ -7868,7 +7872,7 @@ const sections = [
      "The shift causes the primary teeth to become ankylosed",
      "The shift prevents the permanent molars from erupting",
      "A persistent shift can lead to asymmetric mandibular growth",
-     "The shift causes the mid-palatal suture to fuse early"
+     "The shift stops mandibular growth entirely"
     ],
     "correct": 2
    },
@@ -8332,9 +8336,9 @@ const sections = [
     "h": true,
     "typed": {
      "aliases": [
-      "A midline supernumerary or bony defect"
+      "A supernumerary tooth or bony defect"
      ],
-     "show": "A midline supernumerary or bony defect",
+     "show": "A supernumerary tooth or bony defect",
      "fuzzy": true,
      "keys": [
       [
@@ -8347,7 +8351,7 @@ const sections = [
     },
     "options": [
      "A posterior crossbite",
-     "A midline supernumerary or bony defect",
+     "A supernumerary tooth or bony defect",
      "Ankylosis of the central incisors",
      "Normal ugly duckling stage"
     ],
@@ -8442,9 +8446,9 @@ const sections = [
     "u": true,
     "typed": {
      "aliases": [
-      "Keep the primary molar; it can last 30–60 years"
+      "Keep it; it can last 30–60 years"
      ],
-     "show": "Keep the primary molar; it can last 30–60 years",
+     "show": "Keep it; it can last 30–60 years",
      "fuzzy": true,
      "keys": [
       [
@@ -8455,7 +8459,7 @@ const sections = [
      ]
     },
     "options": [
-     "Keep the primary molar; it can last 30–60 years",
+     "Keep it; it can last 30–60 years",
      "Extract it at age 8 to allow drift",
      "Build it up and replace it at age 18",
      "Extract it immediately and place an implant"
@@ -8719,9 +8723,9 @@ const sections = [
     "u": true,
     "typed": {
      "aliases": [
-      "Excessive wear of the anterior teeth"
+      "Excessive tooth wear (grinding)"
      ],
-     "show": "Excessive wear of the anterior teeth",
+     "show": "Excessive tooth wear (grinding)",
      "fuzzy": true,
      "keys": [
       [
@@ -8733,7 +8737,7 @@ const sections = [
     "options": [
      "Finger sucking habit",
      "Normal transition from primary to permanent teeth",
-     "Excessive wear of the anterior teeth",
+     "Excessive tooth wear (grinding)",
      "Lip sucking"
     ],
     "correct": 2
@@ -8788,9 +8792,9 @@ const sections = [
     "h": true,
     "typed": {
      "aliases": [
-      "Know the norms and identify the deviations from them"
+      "Know the norms and find the deviations from them"
      ],
-     "show": "Know the norms and identify the deviations from them",
+     "show": "Know the norms and find the deviations from them",
      "fuzzy": true,
      "keys": [
       [
@@ -8802,7 +8806,7 @@ const sections = [
      ]
     },
     "options": [
-     "Know the norms and identify the deviations from them",
+     "Know the norms and find the deviations from them",
      "Compare with the sibling's treatment",
      "Start with the patient's preferred treatment",
      "List the appliances needed"
@@ -8892,9 +8896,9 @@ const sections = [
     "u": true,
     "typed": {
      "aliases": [
-      "At least two; one can be no treatment"
+      "At least two; one may be doing nothing"
      ],
-     "show": "At least two; one can be no treatment",
+     "show": "At least two; one may be doing nothing",
      "fuzzy": false,
      "keys": [
       [
@@ -8906,7 +8910,7 @@ const sections = [
     "options": [
      "Exactly one plan, chosen by the orthodontist alone",
      "Only the least expensive plan the patient can afford",
-     "At least two; one can be no treatment",
+     "At least two; one may be doing nothing",
      "Only the ideal plan, so the patient isn't confused"
     ],
     "correct": 2
@@ -8945,9 +8949,9 @@ const sections = [
     "h": true,
     "typed": {
      "aliases": [
-      "Contradictory solutions: elastics extrude molars, lengthening the face"
+      "Contradictory solutions: elastics extrude molars and worsen the vertical"
      ],
-     "show": "Contradictory solutions: elastics extrude molars, lengthening the face",
+     "show": "Contradictory solutions: elastics extrude molars and worsen the vertical",
      "fuzzy": true,
      "keys": [
       [
@@ -8958,7 +8962,7 @@ const sections = [
      ]
     },
     "options": [
-     "Contradictory solutions: elastics extrude molars, lengthening the face",
+     "Contradictory solutions: elastics extrude molars and worsen the vertical",
      "Solutions are always compensatory, so the elastics also improve the vertical",
      "Growth modification is impossible, so elastics are the only option",
      "Sequence doesn't affect efficiency, so elastics can start at any time"
@@ -9616,9 +9620,9 @@ const sections = [
     "u": true,
     "typed": {
      "aliases": [
-      "Equilibrate the primary canine to eliminate the shift"
+      "Selectively grind the interfering tooth"
      ],
-     "show": "Equilibrate the primary canine to eliminate the shift",
+     "show": "Selectively grind the interfering tooth",
      "fuzzy": true,
      "keys": [
       [
@@ -9633,7 +9637,7 @@ const sections = [
      "Wait until the permanent canine erupts",
      "Place a rapid palatal expander with heavy force",
      "Refer for orthognathic surgery",
-     "Equilibrate the primary canine to eliminate the shift"
+     "Selectively grind the interfering tooth"
     ],
     "correct": 3
    },
@@ -9728,9 +9732,9 @@ const sections = [
     "h": true,
     "typed": {
      "aliases": [
-      "Herbst appliance"
+      "Herbst"
      ],
-     "show": "Herbst appliance",
+     "show": "Herbst",
      "fuzzy": true,
      "keys": [
       [
@@ -9749,7 +9753,7 @@ const sections = [
     "options": [
      "Protraction facemask",
      "High-pull headgear",
-     "Herbst appliance",
+     "Herbst",
      "Chin cup"
     ],
     "correct": 2
@@ -9881,7 +9885,7 @@ const sections = [
     },
     "options": [
      "Extract the primary canine",
-     "Begin rapid palatal expansion",
+     "Extract the permanent canine",
      "Wait until age 13 and recheck",
      "Extract the permanent lateral incisor"
     ],
@@ -9932,12 +9936,15 @@ const sections = [
        "iatrogen",
        "backward"
       ]
+     ],
+     "not": [
+      "forward"
      ]
     },
     "options": [
      "The pubertal growth spurt showing up in SNB",
      "Treatment-induced backward rotation (iatrogenic)",
-     "Forward rotation of the mandible from growth",
+     "Treatment-induced forward rotation of the mandible",
      "Normal growth for a patient of this age"
     ],
     "correct": 1
