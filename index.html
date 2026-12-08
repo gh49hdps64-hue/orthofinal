@@ -693,8 +693,8 @@ const sections = [
    },
    {
     "id": "q010",
-    "text": "What share of malocclusions have a known specific cause?",
-    "why": "Known cause 5%, unknown 60%; the other 35% is normal occlusion.",
+    "text": "In Proffit's pie chart of the whole population, what share have a malocclusion with a known specific cause?",
+    "why": "Population pie: known cause 5%, unknown cause 60%, normal occlusion 35%.",
     "u": true,
     "typed": {
      "aliases": [
@@ -859,7 +859,7 @@ const sections = [
     "options": [
      "Notochord",
      "Epidermis",
-     "Respiratory epithelium",
+     "Tracheal and bronchial epithelium",
      "Tooth enamel",
      "Nervous system",
      "Neural crest-derived tissues"
@@ -898,11 +898,11 @@ const sections = [
    {
     "id": "q017",
     "text": "Which are derivatives of ENDODERM? (Select all that apply)",
-    "why": "Endoderm = \"GRUE\": GI, respiratory, urinary (bladder/urethra), endocrine glands.",
+    "why": "Endoderm: GI, lower respiratory, bladder/urethra epithelium, thyroid/parathyroid/thymus. (Kidneys are mesoderm; nasal epithelium is ectoderm.)",
     "options": [
      "Thyroid and parathyroid glands",
      "Bladder and urethra epithelium",
-     "Respiratory system epithelium",
+     "Lower respiratory tract epithelium",
      "Tooth enamel",
      "Axial skeleton",
      "GI system epithelium"
@@ -935,7 +935,7 @@ const sections = [
        "urinary"
       ]
      ],
-     "show": "GI system epithelium, Respiratory system epithelium, Thyroid and parathyroid glands, Bladder and urethra epithelium",
+     "show": "GI system epithelium, Lower respiratory tract epithelium, Thyroid and parathyroid glands, Bladder and urethra epithelium",
      "fuzzy": true,
      "hint": "List all 4, separated by commas."
     }
@@ -1029,7 +1029,7 @@ const sections = [
     "text": "Which are derived from cranial neural crest cells? (Select all that apply)",
     "why": "Starred neural crest contributions on the origins slide. Tongue muscles are occipital myotomes; parietal bone is mesoderm.",
     "options": [
-     "Cranial sensory ganglia",
+     "Schwann cells",
      "Parietal bone",
      "Facial fat",
      "Melanocytes",
@@ -1053,15 +1053,13 @@ const sections = [
        "dentin"
       ],
       [
-       "ganglia",
-       "ganglion",
-       "sensory"
+       "schwann"
       ],
       [
        "fat"
       ]
      ],
-     "show": "Melanocytes, Odontoblasts (dentin), Cranial sensory ganglia, Facial fat",
+     "show": "Melanocytes, Odontoblasts (dentin), Schwann cells, Facial fat",
      "fuzzy": true,
      "hint": "List all 4, separated by commas."
     }
@@ -1069,7 +1067,7 @@ const sections = [
    {
     "id": "q022",
     "text": "Neural crest cells of the mandibular prominence originate from:",
-    "why": "Frontonasal = forebrain + midbrain; maxillary = midbrain + r1; mandibular = midbrain + r1–r3.",
+    "why": "Per slide: frontonasal = forebrain + midbrain; maxillary = midbrain + r1; mandibular = midbrain + r1–r3 (classic fate maps give r3 only a small share).",
     "typed": {
      "aliases": [
       "Midbrain and rhombomeres r1, r2, r3"
@@ -1643,7 +1641,7 @@ const sections = [
    {
     "id": "q041",
     "text": "The philtrum of the upper lip is formed by the:",
-    "why": "Key word: philtrum = medial nasal process (intermaxillary segment).",
+    "why": "Key word: philtrum = medial nasal process (intermaxillary segment). One slide credits the frontonasal prominence, which the MNPs come from.",
     "u": true,
     "h": true,
     "typed": {
@@ -2078,7 +2076,7 @@ const sections = [
    {
     "id": "q056",
     "text": "According to Proffit, where does initial fusion of the palatal shelves occur?",
-    "why": "Slide (Proffit): about 1/3 of the way back. Lecture described it as just distal to the incisive foramen, zipping both ways.",
+    "why": "Slide (Proffit): about 1/3 back. Another line on the same slide says the seam forms anteriorly first; lecture said just distal to the incisive foramen, zipping both ways.",
     "u": true,
     "h": true,
     "typed": {
@@ -2162,7 +2160,7 @@ const sections = [
    {
     "id": "q059",
     "text": "According to lecture, why is palatal expansion difficult after about age 15?",
-    "why": "Lecture: the mid-palatal suture isn't fully fused until ~the 3rd decade; most resistance comes from circummaxillary sutures.",
+    "why": "Lecture: not fully fused until ~30; slide: suture growth ends at 1–2 y and obliteration may begin in adolescence. Circummaxillary sutures resist most.",
     "u": true,
     "typed": {
      "aliases": [
@@ -2216,7 +2214,7 @@ const sections = [
    {
     "id": "q061",
     "text": "In a cleft patient, the alveolar bone graft should be placed before about age 11 because:",
-    "why": "Graft before the canine comes down; then wait ~6 months before moving teeth into it.",
+    "why": "Graft before the canine comes down; then wait about 3–6 months (lecture said 6) before moving teeth into it.",
     "typed": {
      "aliases": [
       "The maxillary canine is about to erupt"
@@ -2583,7 +2581,7 @@ const sections = [
    {
     "id": "q074",
     "text": "The mandible forms by:",
-    "why": "Body is intramembranous; condyle is endochondral; Meckel's cartilage does not become bone.",
+    "why": "Body is intramembranous; condyle is endochondral (the slide also excepts the chin midline); Meckel's cartilage does not become bone.",
     "u": true,
     "h": true,
     "typed": {
@@ -2691,7 +2689,7 @@ const sections = [
    {
     "id": "q077",
     "text": "The neurocranium (calvaria and base) differs from the viscerocranium (face) in that the viscerocranium is derived from:",
-    "why": "Neurocranium: mainly occipital somites/somitomeres; viscerocranium: neural crest.",
+    "why": "Viscerocranium = neural crest. Neurocranium is mixed: neural crest in front of the coronal suture/sella, mesoderm behind (occipital, parietal, basisphenoid).",
     "typed": {
      "aliases": [
       "Neural crest ectoderm"
@@ -2737,7 +2735,7 @@ const sections = [
    {
     "id": "q079",
     "text": "True or false: The mid-palatal suture is fully fused by age 15, which is why expansion is hard after 15.",
-    "why": "Lecture: it interlocks (zigzag) rather than fuses; circummaxillary sutures resist.",
+    "why": "Lecture: it interlocks rather than fuses (full fusion ~3rd decade); slide: obliteration may start in adolescence. Circummaxillary sutures resist.",
     "u": true,
     "typed": {
      "aliases": [
@@ -2864,12 +2862,12 @@ const sections = [
    {
     "id": "q084",
     "text": "Which skeletal structures come from MESODERM rather than neural crest? (Select all that apply)",
-    "why": "Neural crest forms facial bones, mandible, ossicles and hyoid; the exceptions are mesoderm.",
+    "why": "Origins slide: neural crest bone except parietal and occipital; ribs, spine and extremities are mesoderm. (The slide also lists laryngeal cartilages, but the thyroid cartilage is mostly neural crest.)",
     "u": true,
     "options": [
      "Maxilla",
-     "Axial skeleton",
-     "Laryngeal cartilages",
+     "Vertebrae",
+     "Ribs",
      "Hyoid bone",
      "Occipital bone",
      "Parietal bone"
@@ -2890,16 +2888,15 @@ const sections = [
        "occipital"
       ],
       [
-       "laryn"
+       "ribs",
+       "rib"
       ],
       [
-       "axial",
-       "rib",
-       "spine",
-       "vertebra"
+       "vertebra",
+       "spine"
       ]
      ],
-     "show": "Parietal bone, Occipital bone, Laryngeal cartilages, Axial skeleton",
+     "show": "Parietal bone, Occipital bone, Ribs, Vertebrae",
      "fuzzy": true,
      "hint": "List all 4, separated by commas."
     }
@@ -2921,14 +2918,14 @@ const sections = [
       ]
      ],
      "not": [
-      "4",
+      "3",
       "9",
       "12"
      ]
     },
     "options": [
      "Week 6",
-     "Week 4",
+     "Week 3",
      "Week 9",
      "Week 12"
     ],
@@ -3432,7 +3429,7 @@ const sections = [
    {
     "id": "q103",
     "text": "The condyle grows upward and backward, so the mandible moves downward and forward. This is:",
-    "why": "The mandible is pushed by its own growth against the glenoid fossa.",
+    "why": "Mandible is carried down and forward while the condyle grows up and back to keep contact with the fossa = primary displacement. (Björk: average condylar direction is up and slightly forward.)",
     "typed": {
      "aliases": [
       "Primary displacement"
@@ -3458,8 +3455,8 @@ const sections = [
    },
    {
     "id": "q104",
-    "text": "The direction of mandibular (condylar) growth is upward and backward, and as a result the mandible translates:",
-    "why": "Growth at the condyle pushes the mandible down and forward.",
+    "text": "In Dr. Premaraj's classic description, the condyle grows upward and backward. As a result, the mandible translates:",
+    "why": "Growth at the condyle is matched by downward and forward translation. Björk's implant data put the average condylar direction slightly forward (−6°).",
     "typed": {
      "aliases": [
       "Downward and forward"
@@ -3564,7 +3561,7 @@ const sections = [
    },
    {
     "id": "q108",
-    "text": "Later forward change of the anterior cranial base in adults is due to:",
+    "text": "Once the anterior cranial base is stable, later forward change at nasion is due to:",
     "why": "The cranial base itself is stable; frontal air sinuses keep enlarging.",
     "typed": {
      "aliases": [
@@ -3751,7 +3748,7 @@ const sections = [
    {
     "id": "q115",
     "text": "Soft tissue convexity WITHOUT the nose (N'-Sn'-Pog') after age 6:",
-    "why": "So don't tell parents the mandible will \"catch up\"; they only see soft tissue.",
+    "why": "The slide table shows an increase from 3 to 9 y but labels it \"stable after 6 y/o\"; the lecture says stable. Parents only see soft tissue.",
     "u": true,
     "h": true,
     "typed": {
@@ -4146,7 +4143,7 @@ const sections = [
    {
     "id": "q129",
     "text": "What is the closure sequence of the fontanelles?",
-    "why": "PSMA: \"don't piss the mama\". All closed by about 18 months.",
+    "why": "PSMA: \"don't piss the mama\". Anterior closes last, by ~18–19 months (slide: 7–19 months).",
     "u": true,
     "h": true,
     "typed": {
@@ -4557,7 +4554,7 @@ const sections = [
    {
     "id": "q144",
     "text": "The most stable structure of the nasomaxillary complex for superimposition is:",
-    "why": "Many papers wrongly use the palate; it isn't stable.",
+    "why": "Per lecture/Björk: the key ridge (zygomatic process). The palate remodels, so it is not a stable registration area.",
     "u": true,
     "h": true,
     "typed": {
@@ -4787,8 +4784,8 @@ const sections = [
    },
    {
     "id": "q152",
-    "text": "On average, matrix rotation of the mandible after about age 8 is:",
-    "why": "Backward until ~7 y, then forward from 8 y; on average all three rotations are forward.",
+    "text": "In the Björk case shown in lecture, matrix rotation of the mandible after about age 8 was:",
+    "why": "Backward until ~7 y, then forward from 8 y. Study averages (4–20 y) were forward for all three rotations.",
     "u": true,
     "typed": {
      "aliases": [
@@ -4815,8 +4812,8 @@ const sections = [
    },
    {
     "id": "q153",
-    "text": "A patient's FMA increases during orthodontic treatment. Most likely:",
-    "why": "Normal growth gives forward matrix rotation and a decreasing FMA.",
+    "text": "An average-growing patient's FMA increases during orthodontic treatment after age 8. Most likely:",
+    "why": "Normal growth gives forward matrix rotation and a decreasing FMA; a true backward rotator is the exception.",
     "u": true,
     "h": true,
     "typed": {
@@ -5137,8 +5134,8 @@ const sections = [
    },
    {
     "id": "q164",
-    "text": "The adolescent growth spurt shows up in which type of facial measurement?",
-    "why": "No spurt in angular/AP measures; \"don't worry, SNB will catch up\" isn't supported. Don't over-extrude during the spurt.",
+    "text": "In Buschang's 6–16 y growth guidelines, which estimates show an adolescent growth spurt?",
+    "why": "Buschang: no spurt for angular and AP measures, only vertical. (Mandibular length itself does peak at puberty: ~5 mm/yr condylar growth.)",
     "u": true,
     "h": true,
     "typed": {
@@ -5154,10 +5151,10 @@ const sections = [
      ]
     },
     "options": [
-     "Angular measures such as ANB",
-     "Vertical measurements only",
      "All facial measurements equally",
-     "AP linear measures such as SNB"
+     "Vertical measurements only",
+     "None of the facial measurements",
+     "AP measures such as SNB and ANB"
     ],
     "correct": 1
    },
@@ -5185,7 +5182,7 @@ const sections = [
    {
     "id": "q166",
     "text": "True or false: Soft tissue convexity without the nose keeps decreasing until age 18.",
-    "why": "It is stable after age 6; skeletal convexity is what decreases.",
+    "why": "The slide labels it stable after age 6; skeletal convexity is what decreases.",
     "u": true,
     "typed": {
      "aliases": [
@@ -5206,7 +5203,7 @@ const sections = [
    {
     "id": "q167",
     "text": "True or false: The palate is a stable reference for maxillary superimposition.",
-    "why": "The nasal surface resorbs and the oral surface apposes; use the key ridge.",
+    "why": "Per lecture: the nasal surface resorbs and the oral surface apposes; use the key ridge.",
     "u": true,
     "typed": {
      "aliases": [
@@ -5281,8 +5278,8 @@ const sections = [
    },
    {
     "id": "q170",
-    "text": "In Björk's study, what year-to-year pattern did INTRAMATRIX rotation of the mandible show (not the overall average)?",
-    "why": "Total = all forward; matrix = backward to 7 y, then forward from 8 y; intramatrix = forward then backward.",
+    "text": "In the Björk case shown in lecture (Case 7017), what year-to-year pattern did INTRAMATRIX rotation show?",
+    "why": "Case 7017: total = forward each year; matrix = backward to 7 y, then forward; intramatrix = forward then backward. Study averages were all forward.",
     "u": true,
     "typed": {
      "aliases": [
@@ -5303,7 +5300,7 @@ const sections = [
    {
     "id": "q171",
     "text": "In Björk's study, what pattern did TOTAL rotation of the mandible show?",
-    "why": "Total rotation (implant line to SN) was forward throughout.",
+    "why": "Total rotation (implant line to SN) was forward; study average about −15° from 4 to 20 y.",
     "u": true,
     "typed": {
      "aliases": [
@@ -5410,8 +5407,8 @@ const sections = [
    },
    {
     "id": "q175",
-    "text": "Permanent tooth buds originate from the primary tooth buds and erupt:",
-    "why": "That's why \"two rows of teeth\" show permanent incisors lingual to primary.",
+    "text": "Permanent anterior tooth buds originate from the primary tooth buds and erupt:",
+    "why": "Incisors and canines erupt lingual to their predecessors; premolars form between the primary molar roots.",
     "typed": {
      "aliases": [
       "Lingual to the primary predecessors"
@@ -5601,7 +5598,7 @@ const sections = [
    {
     "id": "q182",
     "text": "How large is the leeway space per side in each arch?",
-    "why": "Leeway = (C+D+E) − (3+4+5); allows ~1.2 mm more mesial movement of the lower molars.",
+    "why": "Slide (Bishara): mandible 2.4, maxilla 1.2 per side. Proffit gives about 2.5 and 1.5; Moyers 1.7 and 0.9.",
     "u": true,
     "h": true,
     "typed": {
@@ -6123,8 +6120,8 @@ const sections = [
    },
    {
     "id": "q201",
-    "text": "Why shouldn't you remove a primary tooth (or supernumerary) far too early, before the successor is ready to erupt?",
-    "why": "Extract when it's time for the tooth to emerge; also maintain space for drifting molars.",
+    "text": "Why shouldn't you remove a primary tooth far too early, before the successor is ready to erupt?",
+    "why": "Bone fills in over the successor (standard teaching). Note: the slide says remove supernumeraries before problems arise; the lecturer said wait until the tooth is due.",
     "typed": {
      "aliases": [
       "Bone fills in over the successor and can delay its eruption"
@@ -6370,7 +6367,7 @@ const sections = [
    {
     "id": "q210",
     "text": "A permanent maxillary canine overlaps LESS than half of the lateral incisor root on the panoramic radiograph. The chance it will normalize is about:",
-    "why": "<½ → 90% normalize. >½ → extract the primary canine.",
+    "why": "Slide: <½ overlap → ~90% normalize. (Source study, Ericson & Kurol: 91% after primary canine extraction if <½, 64% if >½.)",
     "u": true,
     "h": true,
     "typed": {
@@ -6891,7 +6888,7 @@ const sections = [
    {
     "id": "q229",
     "text": "According to Johnston, do functional appliances grow the mandible?",
-    "why": "They speed growth up during treatment; controls catch up later.",
+    "why": "They speed growth up; controls catch up. Current RCTs/meta-analyses find at most a small (~1–2 mm), clinically minor long-term gain.",
     "u": true,
     "h": true,
     "typed": {
@@ -6920,7 +6917,7 @@ const sections = [
    {
     "id": "q230",
     "text": "Functional appliance treatment produces mandibular advancement of about:",
-    "why": "Compare normal growth: 3 mm/yr juvenile, 5.5 mm/yr pubertal.",
+    "why": "Compare normal growth: 3 mm/yr juvenile, 5.5 mm/yr pubertal. The Johnston slide says some appliances show 4 mm in 6 months, due to displacement.",
     "typed": {
      "aliases": [
       "2 mm per 6 months (4 mm/year)"
@@ -6948,7 +6945,7 @@ const sections = [
    {
     "id": "q231",
     "text": "Why can't the mandibular condyle be \"grown\" like a long bone epiphysis?",
-    "why": "Condylar cartilage ≠ epiphyseal growth plate.",
+    "why": "Condylar cartilage is secondary cartilage, an adaptive growth site, not an epiphyseal plate.",
     "typed": {
      "aliases": [
       "Condylar cartilage is not an epiphyseal growth plate"
@@ -6974,7 +6971,7 @@ const sections = [
    {
     "id": "q232",
     "text": "How do functional appliances correct Class II, according to the evidence presented? (Select all that apply)",
-    "why": "No net mandibular gain; the correction is mostly dental and positional.",
+    "why": "No net mandibular gain per Johnston; correction is mostly dental and positional. Eminence flattening is per lecture (literature: glenoid fossa remodeling).",
     "options": [
      "Displacement of the mandible",
      "Dental effects",
@@ -7150,7 +7147,7 @@ const sections = [
    {
     "id": "q238",
     "text": "Which dental effects are expected from a Twin Block? (Select all that apply)",
-    "why": "Biting on the blocks intrudes; ramp forces push the maxillary posteriors back and the lower incisors forward.",
+    "why": "Lecture: biting on the blocks holds/intrudes maxillary posteriors; ramp forces push maxillary posteriors back and lower incisors forward.",
     "options": [
      "Proclination of mandibular incisors",
      "Distal movement of maxillary posterior teeth",
@@ -7187,7 +7184,7 @@ const sections = [
    {
     "id": "q239",
     "text": "The Herbst appliance holds the mandible forward by about:",
-    "why": "Often worn until the incisors are edge to edge.",
+    "why": "Slide: 4–6 mm forward bite.",
     "typed": {
      "aliases": [
       "4–6 mm"
@@ -7464,7 +7461,7 @@ const sections = [
    {
     "id": "q249",
     "text": "What is the recommended headgear force?",
-    "why": "About 1 kg total for both sides.",
+    "why": "Per side; about 700–900 g total (lecture: ~1 kg).",
     "u": true,
     "h": true,
     "typed": {
@@ -7800,7 +7797,7 @@ const sections = [
    {
     "id": "q261",
     "text": "True or false: Functional appliances produce a net long-term gain in mandibular length compared with untreated controls.",
-    "why": "They speed growth up during treatment; untreated controls catch up.",
+    "why": "Per Johnston/lecture: no net gain. Current evidence: at most ~1–2 mm, clinically minor.",
     "u": true,
     "typed": {
      "aliases": [
@@ -8285,7 +8282,7 @@ const sections = [
    {
     "id": "q278",
     "text": "The quad helix is made from which wire, and what does it mainly do?",
-    "why": "Used for crossbites of moderate magnitude (orthodontic, not skeletal, expansion).",
+    "why": "Mainly buccal tipping (orthodontic expansion) for moderate crossbites; in young children some sutural opening can also occur.",
     "typed": {
      "aliases": [
       ".036 stainless steel; buccal tipping of posterior teeth"
@@ -8419,7 +8416,7 @@ const sections = [
    {
     "id": "q283",
     "text": "What is the relationship between tongue thrust and anterior open bite?",
-    "why": "Try swallowing with teeth apart: you need the tongue to seal, or you choke.",
+    "why": "Lecture and Proffit: the thrust swallow is an adaptation. Note: the slide lists tongue thrust under \"tooth displacement by resting soft tissue\"; resting tongue posture can contribute.",
     "u": true,
     "h": true,
     "typed": {
@@ -8600,22 +8597,24 @@ const sections = [
    {
     "id": "q289",
     "text": "Why did the lecturer prefer a crib over a spur reminder appliance?",
-    "why": "Spurs hurt (negative reinforcement); a crib just blocks the thumb.",
+    "why": "Lecture called it \"positive, not negative, reinforcement\"; the thumb trophy is the real positive reinforcement.",
     "typed": {
      "aliases": [
-      "It is positive, not negative, reinforcement"
+      "Spurs work by pain; a crib just blocks the thumb"
      ],
-     "show": "It is positive, not negative, reinforcement",
+     "show": "Spurs work by pain; a crib just blocks the thumb",
      "fuzzy": true,
      "keys": [
       [
-       "positive",
-       "negative"
+       "pain",
+       "hurt",
+       "punish",
+       "block"
       ]
      ]
     },
     "options": [
-     "It is positive, not negative, reinforcement",
+     "Spurs work by pain; a crib just blocks the thumb",
      "Spurs cost more to make in the lab",
      "Cribs are removable for cleaning",
      "Spurs cannot be cemented to bands"
@@ -8625,17 +8624,19 @@ const sections = [
    {
     "id": "q290",
     "text": "What is the evidence for \"orthodontic\" pacifiers preventing malocclusion?",
-    "why": "\"If it's too good to be true…\"",
+    "why": "Lecture: \"too good to be true.\" Systematic reviews find the evidence weak or insufficient.",
     "typed": {
      "aliases": [
-      "There is no evidence"
+      "No good evidence that they prevent malocclusion"
      ],
-     "show": "There is no evidence",
+     "show": "No good evidence that they prevent malocclusion",
      "fuzzy": true,
      "keys": [
       [
        "no",
-       "none"
+       "none",
+       "weak",
+       "insufficient"
       ]
      ]
     },
@@ -8643,7 +8644,7 @@ const sections = [
      "Evidence only for preventing crossbites",
      "Strong evidence from randomized trials",
      "Evidence only in children under 2",
-     "There is no evidence"
+     "No good evidence that they prevent malocclusion"
     ],
     "correct": 3
    },
@@ -8688,7 +8689,7 @@ const sections = [
    {
     "id": "q292",
     "text": "A retained primary tooth whose permanent successor has about 3/4 root formation should be:",
-    "why": "It can disrupt eruption, alignment and spacing.",
+    "why": "Per slide: a permanent tooth should replace its predecessor at ~3/4 root formation, so a retained primary should be removed.",
     "typed": {
      "aliases": [
       "Removed"
@@ -9044,7 +9045,7 @@ const sections = [
    {
     "id": "q305",
     "text": "True or false: Tongue thrust is the primary cause of anterior open bite.",
-    "why": "Tongue thrust compensates for the open bite so the patient can swallow.",
+    "why": "The thrust swallow compensates for the open bite. (Slide lists tongue thrust under soft-tissue causes; resting posture can contribute.)",
     "u": true,
     "typed": {
      "aliases": [
@@ -9298,7 +9299,7 @@ const sections = [
    {
     "id": "q314",
     "text": "In treatment planning, \"efficacy\" means:",
-    "why": "Efficiency = doing it with the least resources.",
+    "why": "Lecturer's definitions: efficacy = right things; efficiency = least resources. (Management texts call \"right things\" effectiveness.)",
     "u": true,
     "typed": {
      "aliases": [
@@ -9323,7 +9324,7 @@ const sections = [
    {
     "id": "q315",
     "text": "\"Efficiency\" in treatment planning means:",
-    "why": "Efficacy = right things; efficiency = least resources.",
+    "why": "Lecturer's definitions: efficacy = right things; efficiency = least resources.",
     "typed": {
      "aliases": [
       "Doing things with the least resources"
@@ -9783,7 +9784,7 @@ const sections = [
    },
    {
     "id": "q330",
-    "text": "According to ABO standards, a \"relatively flat\" occlusal plane has a curve of Spee of less than:",
+    "text": "Per the lecture (citing ABO), a \"relatively flat\" occlusal plane has a curve of Spee of less than:",
     "why": "Andrews' sixth key.",
     "u": true,
     "typed": {
@@ -10207,7 +10208,7 @@ const sections = [
    {
     "id": "q344",
     "text": "A 9-year-old has a mild Class III (3 mm) from maxillary deficiency and good compliance. The best treatment is:",
-    "why": "Chin cups don't work; headgear and Herbst are Class II correctors.",
+    "why": "No evidence chin cups restrict mandibular growth, and the problem here is maxillary; headgear and Herbst are Class II correctors.",
     "u": true,
     "typed": {
      "aliases": [
@@ -10430,7 +10431,7 @@ const sections = [
    {
     "id": "q352",
     "text": "A patient's FMA increased 3° during treatment between ages 12 and 14. What does this suggest?",
-    "why": "Natural matrix rotation is forward, so FMA should decrease.",
+    "why": "On average, matrix rotation after age 7 is forward, so FMA should decrease; an increase points to treatment (e.g., molar extrusion) unless the patient is a backward rotator.",
     "u": true,
     "typed": {
      "aliases": [
